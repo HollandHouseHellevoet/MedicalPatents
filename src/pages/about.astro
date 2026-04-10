@@ -32,63 +32,79 @@ const extraSchema = [
 
 <BaseLayout title={title} description={description} ogType="profile" schema={extraSchema}>
   <article>
-    <header class="bg-sand-50 border-b border-navy-900/8">
-      <div class="container-wide pt-10 pb-16">
+    <header class="bg-paper-100 border-b border-navy-900/12">
+      <div class="container-wide pt-12 pb-20">
         <BreadcrumbTrail items={[{ name: 'Home', href: '/' }, { name: 'About' }]} />
 
-        <div class="mt-8 grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] items-start">
+        <div class="mt-10 grid gap-12 lg:gap-16 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.6fr)] items-start">
           {/* Portrait */}
-          <div class="relative aspect-[4/5] rounded-2xl bg-gradient-to-br from-navy-900 via-navy-800 to-teal-800 overflow-hidden flex items-center justify-center shadow-[0_24px_48px_-12px_rgba(11,31,58,0.25)]">
+          <figure class="relative bg-paper-50 border border-navy-900/15 p-6 md:p-8 shadow-[0_2px_4px_rgba(8,26,51,0.04),0_20px_40px_-20px_rgba(8,26,51,0.14)]">
             {/* TODO-USER-REVIEW: replace with real headshot */}
-            <svg class="absolute inset-0 w-full h-full opacity-10" aria-hidden="true" viewBox="0 0 400 500">
-              <defs>
-                <pattern id="dotsAbout" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-                  <circle cx="2" cy="2" r="1.2" fill="#fff" />
-                </pattern>
-              </defs>
-              <rect width="400" height="500" fill="url(#dotsAbout)" />
-            </svg>
-            <div class="relative text-center text-sand-100 p-8">
-              <div class="w-32 h-32 mx-auto rounded-full bg-sand-100/10 ring-2 ring-sand-100/20 flex items-center justify-center mb-5">
-                <span class="font-serif text-5xl text-sand-100">JB</span>
+            <div class="relative aspect-[4/5] bg-navy-900 overflow-hidden flex items-center justify-center">
+              <svg class="absolute inset-0 w-full h-full opacity-[0.09]" aria-hidden="true" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <pattern id="aboutLines" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+                    <path d="M 0 8 L 8 0" stroke="#f4ecd0" stroke-width="0.6" />
+                  </pattern>
+                </defs>
+                <rect width="400" height="500" fill="url(#aboutLines)" />
+              </svg>
+              <span class="absolute top-3 left-3 w-7 h-7 border-l border-t border-gold-400" aria-hidden="true"></span>
+              <span class="absolute top-3 right-3 w-7 h-7 border-r border-t border-gold-400" aria-hidden="true"></span>
+              <span class="absolute bottom-3 left-3 w-7 h-7 border-l border-b border-gold-400" aria-hidden="true"></span>
+              <span class="absolute bottom-3 right-3 w-7 h-7 border-r border-b border-gold-400" aria-hidden="true"></span>
+
+              <div class="relative text-center px-8">
+                <p class="font-serif text-[4.5rem] italic text-gold-300 leading-none">JB</p>
+                <div class="mt-5 h-px w-14 bg-gold-500 mx-auto"></div>
+                <p class="mt-5 font-serif text-[1.375rem] text-paper-50">John Behles</p>
+                <p class="mt-1 text-[0.6875rem] uppercase tracking-[0.22em] text-paper-200/75">Esq.</p>
               </div>
-              <p class="font-serif text-2xl">John Behles, Esq.</p>
-              <p class="text-sand-200/80 text-sm mt-1">Registered U.S. Patent Attorney</p>
             </div>
-          </div>
+            <figcaption class="mt-6 text-center">
+              <p class="font-serif text-[1.125rem] text-navy-900">{ATTORNEY.name}, {ATTORNEY.honorific}</p>
+              <p class="mt-1 text-[0.6875rem] uppercase tracking-[0.22em] text-ink-500">
+                Registered U.S. Patent Attorney
+              </p>
+            </figcaption>
+          </figure>
 
           <div>
-            <p class="eyebrow">Attorney profile</p>
-            <h1 class="mt-3">John Behles, Esq.</h1>
-            <p class="mt-4 text-xl text-teal-700 font-serif italic">
-              Registered U.S. Patent Attorney · Mechanical Engineer · Medical Device IP
+            <p class="eyebrow">
+              <span class="h-px w-10 bg-gold-500"></span>
+              <span>Attorney Profile</span>
+            </p>
+            <h1 class="mt-5">John Behles, <span class="italic">Esq.</span></h1>
+            <p class="mt-5 text-[1.125rem] md:text-[1.25rem] text-ink-700 leading-[1.7] max-w-2xl">
+              Registered U.S. Patent Attorney &middot; Mechanical Engineer &middot;
+              Two Decades of Medical Device IP Practice
             </p>
 
-            <div class="mt-8 grid gap-4 sm:grid-cols-2 text-sm">
-              <div class="rounded-lg bg-sand-100 border border-navy-900/8 p-4">
-                <div class="text-xs text-ink-500 uppercase tracking-wider font-semibold">Experience</div>
-                <div class="mt-1 text-navy-900 font-serif text-lg">{ATTORNEY.yearsOfExperience}+ years</div>
+            <dl class="mt-10 grid gap-px bg-navy-900/15 sm:grid-cols-2 border border-navy-900/15">
+              <div class="bg-paper-50 p-6">
+                <dt class="text-[0.6875rem] uppercase tracking-[0.18em] text-ink-500 font-semibold">Experience</dt>
+                <dd class="mt-2 font-serif text-[1.125rem] text-navy-900 leading-tight">{ATTORNEY.yearsOfExperience}+ Years</dd>
               </div>
-              <div class="rounded-lg bg-sand-100 border border-navy-900/8 p-4">
-                <div class="text-xs text-ink-500 uppercase tracking-wider font-semibold">USPTO</div>
-                <div class="mt-1 text-navy-900 font-serif text-lg">Registered Patent Practitioner</div>
+              <div class="bg-paper-50 p-6">
+                <dt class="text-[0.6875rem] uppercase tracking-[0.18em] text-ink-500 font-semibold">USPTO</dt>
+                <dd class="mt-2 font-serif text-[1.125rem] text-navy-900 leading-tight">Registered Practitioner</dd>
               </div>
-              <div class="rounded-lg bg-sand-100 border border-navy-900/8 p-4">
-                <div class="text-xs text-ink-500 uppercase tracking-wider font-semibold">Focus</div>
-                <div class="mt-1 text-navy-900 font-serif text-lg">Medical Devices & Medtech</div>
+              <div class="bg-paper-50 p-6">
+                <dt class="text-[0.6875rem] uppercase tracking-[0.18em] text-ink-500 font-semibold">Focus</dt>
+                <dd class="mt-2 font-serif text-[1.125rem] text-navy-900 leading-tight">Medical Devices &amp; Medtech</dd>
               </div>
-              <div class="rounded-lg bg-sand-100 border border-navy-900/8 p-4">
-                <div class="text-xs text-ink-500 uppercase tracking-wider font-semibold">Background</div>
-                <div class="mt-1 text-navy-900 font-serif text-lg">B.S. M.E. + J.D.</div>
+              <div class="bg-paper-50 p-6">
+                <dt class="text-[0.6875rem] uppercase tracking-[0.18em] text-ink-500 font-semibold">Background</dt>
+                <dd class="mt-2 font-serif text-[1.125rem] text-navy-900 leading-tight">B.S. M.E. &middot; J.D.</dd>
               </div>
-            </div>
+            </dl>
 
-            <div class="mt-8 flex flex-wrap gap-3">
+            <div class="mt-10 flex flex-wrap gap-4">
               <Button href="/contact" variant="primary" size="md">
-                Schedule a Strategy Call
+                Request a Strategy Call
               </Button>
               <Button href={ATTORNEY.linkedin} variant="ghost" size="md" external>
-                LinkedIn →
+                LinkedIn Profile
               </Button>
             </div>
           </div>
@@ -97,14 +113,14 @@ const extraSchema = [
     </header>
 
     {/* ───────────── Narrative ───────────── */}
-    <section class="container-wide py-14 md:py-20 grid gap-12 lg:grid-cols-[minmax(0,1fr)_320px]">
-      <div class="prose-medical">
+    <section class="container-wide py-16 md:py-24 grid gap-16 lg:grid-cols-[minmax(0,1fr)_320px]">
+      <div class="prose-legal">
         <h2>An engineer first, an attorney by design</h2>
         <p>
           John Behles came to patent law the long way around. He trained as a mechanical
           engineer at the University of Tulsa College of Engineering, where he developed the
-          technical intuition that would later shape his legal practice — the ability to look
-          at a mechanism, a tolerance stack-up, or a fluid path and immediately understand
+          technical intuition that would later shape his legal practice &mdash; the ability to
+          look at a mechanism, a tolerance stack-up, or a fluid path and immediately understand
           not just what it does, but <em>why</em> it does it. Only later did he earn his
           Juris Doctor from the University of Tulsa College of Law, bringing his engineering
           fluency into the service of inventors.
@@ -123,33 +139,33 @@ const extraSchema = [
         <p>
           Over more than two decades of practice, John has built a specialty at the
           intersection of patent law and medical device innovation. His practice spans the
-          full IP lifecycle for medtech clients:
+          full intellectual property lifecycle for medtech clients:
         </p>
         <ul>
           <li>
-            <strong>Patent prosecution</strong> — drafting utility and design patent
+            <strong>Patent prosecution</strong> &mdash; drafting utility and design patent
             applications, responding to Office Actions, conducting examiner interviews, and
             shepherding applications through to issuance. John is a registered U.S. patent
             practitioner before the USPTO.
           </li>
           <li>
-            <strong>Freedom-to-operate and non-infringement opinions</strong> — rigorous,
+            <strong>Freedom-to-operate and non-infringement opinions</strong> &mdash; rigorous,
             claim-level analyses that medtech startups rely on before commercial launch,
             510(k) submission, or fundraising.
           </li>
           <li>
-            <strong>Reexamination, appeals, and accelerated examination</strong> —
+            <strong>Reexamination, appeals, and accelerated examination</strong> &mdash;
             including PTAB appeals, ex parte reexamination strategy, and Track One
             prioritized examination for time-sensitive filings.
           </li>
           <li>
-            <strong>Licensing and portfolio strategy</strong> — structuring license
+            <strong>Licensing and portfolio strategy</strong> &mdash; structuring license
             agreements, royalty arrangements, and field-of-use carve-outs, and building
             portfolios that align with commercial objectives rather than filing counts.
           </li>
           <li>
-            <strong>Patent and trademark litigation support</strong> — second-chair trial
-            and pretrial support, with a particular strength in claim construction and
+            <strong>Patent and trademark litigation support</strong> &mdash; second-chair
+            trial and pretrial support, with a particular strength in claim construction and
             prosecution-history briefing for medical device matters.
           </li>
         </ul>
@@ -160,9 +176,9 @@ const extraSchema = [
           physician-led healthcare investment initiative, where he advises on legal and
           strategic questions at the intersection of medical device innovation, clinical
           practice, and commercial deployment. This engagement keeps him in constant contact
-          with the commercial realities his medtech clients navigate — the 510(k) timeline,
-          the capital markets, the clinical evidence burden, and the pressure to translate
-          an invention into an asset on a balance sheet.
+          with the commercial realities his medtech clients navigate &mdash; the 510(k)
+          timeline, the capital markets, the clinical evidence burden, and the pressure to
+          translate an invention into an asset on a balance sheet.
         </p>
 
         <h2>The work he wants to do</h2>
@@ -174,19 +190,17 @@ const extraSchema = [
           attorney who will tell them the truth about what can and cannot be protected.
         </p>
 
-        <p>
-          If that sounds like you, the next step is a free strategy call.
-        </p>
+        <p>If that sounds like you, the next step is a strategy call.</p>
 
         <h2>Credentials</h2>
         <ul>
           {ATTORNEY.education.map((ed) => (
             <li>
-              <strong>{ed.degree}</strong> — {ed.institution}
+              <strong>{ed.degree}</strong> &mdash; {ed.institution}
             </li>
           ))}
           <li>
-            <strong>USPTO Registered Patent Practitioner</strong> — United States Patent
+            <strong>USPTO Registered Patent Practitioner</strong> &mdash; United States Patent
             and Trademark Office
             {/* TODO-USER-REVIEW: add registration number */}
           </li>
@@ -204,37 +218,44 @@ const extraSchema = [
       </div>
 
       {/* Aside */}
-      <aside class="lg:sticky lg:top-24 h-fit space-y-6">
-        <div class="rounded-xl bg-navy-900 text-sand-50 p-7">
-          <p class="eyebrow text-teal-300 mb-2">Talk to John</p>
-          <h3 class="text-sand-50 text-lg leading-snug">Book a free 30-minute strategy call</h3>
-          <p class="mt-3 text-sm text-sand-200/80 leading-relaxed">
-            We'll walk through your invention, the prior art landscape, and a practical path to an issued patent.
+      <aside class="lg:sticky lg:top-28 h-fit space-y-8">
+        <div class="border-t border-navy-900/20 pt-6">
+          <p class="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-700 mb-4">
+            Talk to John
+          </p>
+          <h3 class="font-serif text-[1.1875rem] text-navy-900 leading-snug">
+            Request a complimentary 30-minute strategy call.
+          </h3>
+          <p class="mt-4 text-[0.875rem] text-ink-600 leading-[1.75]">
+            We will walk through your invention, the prior art landscape, and a practical
+            path to an issued patent. NDA on request.
           </p>
           <a
             href="/contact"
-            class="mt-5 inline-flex items-center justify-center w-full rounded-full bg-teal-500 hover:bg-teal-400 text-navy-900 font-semibold px-5 py-3 text-sm transition-colors"
+            class="mt-6 inline-flex items-center gap-2 px-5 py-3 bg-navy-900 text-paper-50 text-[0.75rem] font-semibold uppercase tracking-[0.18em] no-underline hover:bg-navy-800 transition-colors"
           >
-            Schedule a Call →
+            Request Consultation
           </a>
         </div>
 
-        <div class="rounded-xl border border-navy-900/10 p-6 bg-sand-50">
-          <h4 class="text-sm font-semibold text-navy-900 mb-3">Contact directly</h4>
-          <ul class="space-y-2 text-sm text-ink-700">
+        <div class="border-t border-navy-900/20 pt-6">
+          <p class="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-700 mb-4">
+            Contact Directly
+          </p>
+          <ul class="space-y-3 text-[0.875rem]">
             <li>
-              <a href={`mailto:${SITE.email}`} class="text-teal-700 hover:text-teal-800 underline underline-offset-2 break-all">
+              <a href={`mailto:${SITE.email}`} class="text-navy-900 hover:text-gold-700 break-all">
                 {SITE.email}
               </a>
             </li>
             <li>
-              <a href={`tel:${SITE.phone}`} class="text-teal-700 hover:text-teal-800 underline underline-offset-2">
+              <a href={`tel:${SITE.phone}`} class="text-navy-900 hover:text-gold-700">
                 {SITE.phoneDisplay}
               </a>
             </li>
             <li>
-              <a href={ATTORNEY.linkedin} class="text-teal-700 hover:text-teal-800 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
-                LinkedIn profile
+              <a href={ATTORNEY.linkedin} class="text-navy-900 hover:text-gold-700" target="_blank" rel="noopener noreferrer">
+                LinkedIn Profile
               </a>
             </li>
           </ul>

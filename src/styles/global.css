@@ -4,64 +4,67 @@
 @import '@fontsource-variable/inter/wght.css';
 
 /* ─────────────────────────────────────────────────────────────────────────
-   Design tokens (Tailwind v4 @theme)
+   Design tokens — medtech meets high-brow legal
+   Navy + ivory paper + restrained institutional gold.
    ───────────────────────────────────────────────────────────────────────── */
 @theme {
-  /* Palette */
-  --color-navy-50:  #f3f6fb;
-  --color-navy-100: #e4ecf6;
-  --color-navy-200: #c4d4e8;
-  --color-navy-300: #93b0d2;
-  --color-navy-400: #5d85b4;
-  --color-navy-500: #3c649a;
-  --color-navy-600: #2c4d7d;
-  --color-navy-700: #223c62;
-  --color-navy-800: #152949;
-  --color-navy-900: #0b1f3a;
-  --color-navy-950: #060f1f;
+  /* Navy — the institutional spine */
+  --color-navy-50:  #f2f5fa;
+  --color-navy-100: #e1e8f2;
+  --color-navy-200: #bfcde0;
+  --color-navy-300: #8da7c6;
+  --color-navy-400: #557ba5;
+  --color-navy-500: #345a84;
+  --color-navy-600: #244568;
+  --color-navy-700: #1a3350;
+  --color-navy-800: #10223a;
+  --color-navy-900: #081a33;
+  --color-navy-950: #030c1c;
 
-  --color-teal-50:  #eefbfa;
-  --color-teal-100: #d1f5f2;
-  --color-teal-200: #a5ebe6;
-  --color-teal-300: #6cdbd4;
-  --color-teal-400: #38c2ba;
-  --color-teal-500: #1fa9a0;
-  --color-teal-600: #168781;
-  --color-teal-700: #166b67;
-  --color-teal-800: #175553;
-  --color-teal-900: #174745;
+  /* Gold — the single, restrained accent (muted, warm, prestigious) */
+  --color-gold-50:  #fbf8ef;
+  --color-gold-100: #f4ecd0;
+  --color-gold-200: #e8d8a1;
+  --color-gold-300: #d7bd6b;
+  --color-gold-400: #c2a247;
+  --color-gold-500: #a5833d;
+  --color-gold-600: #866932;
+  --color-gold-700: #68512a;
+  --color-gold-800: #4c3b20;
+  --color-gold-900: #332818;
 
-  --color-sand-50:  #fbf9f4;
-  --color-sand-100: #f5f1ea;
-  --color-sand-200: #ebe3d2;
-  --color-sand-300: #ddd0b3;
-  --color-sand-400: #c9b488;
-  --color-sand-500: #b89a66;
+  /* Paper — warm ivory ground with range for layered sections */
+  --color-paper-50:  #fdfbf5;
+  --color-paper-100: #faf6ec;
+  --color-paper-200: #f2ead6;
+  --color-paper-300: #e6dabb;
+  --color-paper-400: #d1c097;
 
-  --color-ink-900: #12161c;
-  --color-ink-800: #1c2230;
-  --color-ink-700: #293041;
-  --color-ink-600: #3a4354;
-  --color-ink-500: #5a6475;
-  --color-ink-400: #828c9c;
-  --color-ink-300: #b4bcc9;
-  --color-ink-200: #d8dde5;
-  --color-ink-100: #eef0f4;
+  /* Ink — richer charcoal for book-like body text */
+  --color-ink-900: #0d121c;
+  --color-ink-800: #171d2a;
+  --color-ink-700: #242b3c;
+  --color-ink-600: #3a4255;
+  --color-ink-500: #5a6376;
+  --color-ink-400: #828b9d;
+  --color-ink-300: #b4bbcb;
+  --color-ink-200: #d8dce6;
+  --color-ink-100: #eef0f5;
 
   /* Typography */
-  --font-serif: 'Fraunces Variable', ui-serif, Georgia, 'Times New Roman', serif;
-  --font-sans:  'Inter Variable', ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+  --font-serif: 'Fraunces Variable', ui-serif, 'Caslon', 'Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans:  'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono:  ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  /* Radius */
-  --radius-sm: 0.25rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.875rem;
-  --radius-xl: 1.25rem;
+  /* Sharpness — law firms don't do pill buttons */
+  --radius-none: 0;
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-lg: 3px;
 
-  /* Shadow */
-  --shadow-soft: 0 1px 2px rgb(11 31 58 / 0.04), 0 8px 24px rgb(11 31 58 / 0.06);
-  --shadow-elevated: 0 2px 4px rgb(11 31 58 / 0.06), 0 24px 48px -12px rgb(11 31 58 / 0.18);
+  /* Shadows are minimal. Elevation comes from hairlines and whitespace. */
+  --shadow-soft: 0 1px 2px rgb(8 26 51 / 0.04);
+  --shadow-elevated: 0 2px 4px rgb(8 26 51 / 0.06), 0 16px 32px -16px rgb(8 26 51 / 0.12);
 }
 
 /* ─────────────────────────────────────────────────────────────────────────
@@ -69,11 +72,13 @@
    ───────────────────────────────────────────────────────────────────────── */
 :root {
   color-scheme: light;
-  --bg: var(--color-sand-100);
+  --bg: var(--color-paper-100);
   --fg: var(--color-ink-900);
   --muted: var(--color-ink-500);
-  --accent: var(--color-teal-600);
+  --accent: var(--color-gold-600);
   --primary: var(--color-navy-900);
+  --rule: rgb(8 26 51 / 0.12);
+  --rule-strong: rgb(8 26 51 / 0.22);
 }
 
 html {
@@ -98,34 +103,56 @@ body {
   color: var(--fg);
   font-family: var(--font-sans);
   font-feature-settings: 'cv11', 'ss01', 'ss03';
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 h1, h2, h3, h4 {
   font-family: var(--font-serif);
-  font-weight: 500;
-  letter-spacing: -0.015em;
+  font-weight: 450;
+  letter-spacing: -0.018em;
   color: var(--color-navy-900);
-  line-height: 1.15;
+  line-height: 1.12;
   font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 30, "opsz" 144;
 }
 
-h1 { font-size: clamp(2.25rem, 1.5rem + 3.2vw, 4.25rem); font-weight: 450; }
-h2 { font-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.75rem); }
-h3 { font-size: clamp(1.25rem, 1rem + 0.8vw, 1.625rem); }
-h4 { font-size: 1.125rem; font-weight: 600; }
+h1 {
+  font-size: clamp(2.5rem, 1.5rem + 4.2vw, 4.75rem);
+  font-weight: 420;
+  letter-spacing: -0.022em;
+}
+h2 {
+  font-size: clamp(1.875rem, 1.3rem + 2vw, 3rem);
+  font-weight: 440;
+}
+h3 {
+  font-size: clamp(1.25rem, 1rem + 0.8vw, 1.625rem);
+  font-weight: 480;
+}
+h4 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  letter-spacing: -0.005em;
+}
 
 p { max-width: 68ch; }
 
 a {
-  color: var(--color-teal-700);
-  text-decoration: none;
-  transition: color 150ms ease;
+  color: var(--color-navy-900);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--color-gold-500);
+  transition: color 180ms ease, text-decoration-color 180ms ease;
 }
-a:hover { color: var(--color-teal-600); }
+a:hover {
+  color: var(--color-gold-700);
+  text-decoration-color: var(--color-gold-700);
+}
 
 ::selection {
-  background: var(--color-teal-200);
+  background: var(--color-gold-200);
   color: var(--color-navy-900);
 }
 
@@ -133,9 +160,9 @@ a:hover { color: var(--color-teal-600); }
    Focus + skip link
    ───────────────────────────────────────────────────────────────────────── */
 :focus-visible {
-  outline: 2px solid var(--color-teal-500);
+  outline: 2px solid var(--color-gold-500);
   outline-offset: 3px;
-  border-radius: 3px;
+  border-radius: 1px;
 }
 
 .skip-link {
@@ -143,10 +170,11 @@ a:hover { color: var(--color-teal-600); }
   left: -9999px;
   top: 0;
   background: var(--color-navy-900);
-  color: white;
+  color: var(--color-paper-50);
   padding: 0.75rem 1rem;
   z-index: 100;
   font-weight: 600;
+  letter-spacing: 0.02em;
 }
 .skip-link:focus { left: 1rem; top: 1rem; }
 
@@ -154,72 +182,133 @@ a:hover { color: var(--color-teal-600); }
    Utilities
    ───────────────────────────────────────────────────────────────────────── */
 @utility container-wide {
-  max-width: 80rem;
+  max-width: 82rem;
   margin-inline: auto;
-  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+  padding-inline: clamp(1.5rem, 4.5vw, 3rem);
 }
 
 @utility container-narrow {
-  max-width: 48rem;
+  max-width: 46rem;
   margin-inline: auto;
-  padding-inline: clamp(1.25rem, 4vw, 2rem);
+  padding-inline: clamp(1.5rem, 4.5vw, 2.5rem);
 }
 
 @utility section-y {
-  padding-block: clamp(3.5rem, 8vw, 6rem);
+  padding-block: clamp(4rem, 9vw, 7rem);
 }
 
+/* Small-caps label in tracked sans — the high-brow legal eyebrow */
 @utility eyebrow {
   font-family: var(--font-sans);
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--color-teal-700);
+  letter-spacing: 0.22em;
+  color: var(--color-gold-700);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
-@utility prose-medical {
-  max-width: 68ch;
+/* Hairline rule — the connective tissue of institutional design */
+@utility rule-hairline {
+  border: 0;
+  border-top: 1px solid var(--rule);
+}
+
+@utility rule-hairline-strong {
+  border: 0;
+  border-top: 1px solid var(--rule-strong);
+}
+
+/* Classical measured serif prose for article body */
+@utility prose-legal {
+  max-width: 64ch;
   color: var(--color-ink-800);
   font-size: 1.0625rem;
-  line-height: 1.75;
+  line-height: 1.78;
+  font-feature-settings: 'kern', 'liga', 'onum';
 
-  & h2 { margin-top: 2.5em; margin-bottom: 0.6em; }
-  & h3 { margin-top: 2em; margin-bottom: 0.5em; }
-  & p  { margin-bottom: 1.15em; }
-  & ul, & ol { margin-bottom: 1.25em; padding-left: 1.4em; }
-  & li { margin-bottom: 0.4em; }
+  & h2 {
+    margin-top: 2.8em;
+    margin-bottom: 0.7em;
+    font-size: 1.625rem;
+    font-weight: 450;
+  }
+  & h3 {
+    margin-top: 2.2em;
+    margin-bottom: 0.5em;
+    font-size: 1.25rem;
+    font-weight: 500;
+  }
+  & p  { margin-bottom: 1.2em; }
+  & ul, & ol { margin-bottom: 1.4em; padding-left: 1.4em; }
+  & li { margin-bottom: 0.5em; }
   & ul li { list-style: disc; }
   & ol li { list-style: decimal; }
-  & a { color: var(--color-teal-700); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  & a {
+    color: var(--color-navy-900);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--color-gold-500);
+  }
+  & a:hover {
+    color: var(--color-gold-700);
+    text-decoration-color: var(--color-gold-700);
+  }
   & strong { color: var(--color-navy-900); font-weight: 600; }
+  & em { color: var(--color-ink-900); }
   & blockquote {
-    border-left: 3px solid var(--color-teal-500);
-    padding-left: 1.25rem;
+    border-left: 2px solid var(--color-gold-500);
+    padding: 0.25em 0 0.25em 1.5rem;
+    font-family: var(--font-serif);
     font-style: italic;
-    color: var(--color-ink-700);
-    margin: 1.5em 0;
+    font-size: 1.1875rem;
+    color: var(--color-navy-800);
+    margin: 1.75em 0;
+    line-height: 1.55;
   }
   & code {
-    background: var(--color-sand-200);
-    padding: 0.1em 0.35em;
-    border-radius: 0.25rem;
+    background: var(--color-paper-200);
+    padding: 0.1em 0.4em;
+    border-radius: 1px;
     font-size: 0.925em;
     font-family: var(--font-mono);
+    color: var(--color-navy-800);
+  }
+  & hr {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 3em 0;
   }
 }
 
 /* ─────────────────────────────────────────────────────────────────────────
-   Animation
+   Animation — subtle, institutional
    ───────────────────────────────────────────────────────────────────────── */
 @keyframes fadeUp {
-  from { opacity: 0; transform: translateY(8px); }
+  from { opacity: 0; transform: translateY(10px); }
   to   { opacity: 1; transform: translateY(0); }
 }
 
 .fade-up {
-  animation: fadeUp 600ms ease-out both;
+  animation: fadeUp 700ms cubic-bezier(0.2, 0.6, 0.2, 1) both;
 }
-.fade-up-delay-1 { animation-delay: 80ms; }
-.fade-up-delay-2 { animation-delay: 160ms; }
-.fade-up-delay-3 { animation-delay: 240ms; }
+.fade-up-delay-1 { animation-delay: 90ms; }
+.fade-up-delay-2 { animation-delay: 180ms; }
+.fade-up-delay-3 { animation-delay: 270ms; }
+
+/* Subtle underline reveal for body links inside dark sections */
+.link-gold-on-dark {
+  color: var(--color-paper-100);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--color-gold-400);
+  transition: color 180ms ease, text-decoration-color 180ms ease;
+}
+.link-gold-on-dark:hover {
+  color: var(--color-gold-300);
+  text-decoration-color: var(--color-gold-300);
+}

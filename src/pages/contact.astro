@@ -18,60 +18,65 @@ const schema = [
     description: `Schedule a strategy call or contact ${SITE.name} to discuss medical device patent matters.`,
   },
 ];
+
+const points = [
+  'An overview of your invention (NDA on request)',
+  "Honest initial read on what's patentable and what isn't",
+  'A practical next step — scope, timeline, and budget range',
+  'No obligation, no high-pressure sales pitch',
+];
 ---
 
 <BaseLayout
-  title="Contact — Schedule a Strategy Call"
-  description={`Schedule a free 30-minute medical device patent strategy call with John Behles, Esq. NDA-friendly, no obligation. Email ${SITE.email} or use the form.`}
+  title="Contact — Request a Strategy Call"
+  description={`Request a complimentary 30-minute medical device patent strategy call with John Behles, Esq. NDA on request, no obligation. Email ${SITE.email} or use the form.`}
   schema={schema}
 >
-  <header class="bg-sand-50 border-b border-navy-900/8">
-    <div class="container-wide pt-10 pb-14">
+  <header class="bg-paper-100 border-b border-navy-900/12">
+    <div class="container-wide pt-12 pb-16">
       <BreadcrumbTrail items={[{ name: 'Home', href: '/' }, { name: 'Contact' }]} />
-      <div class="mt-6 max-w-3xl">
-        <p class="eyebrow">Contact</p>
-        <h1 class="mt-3 text-balance">Let's talk about your invention.</h1>
-        <p class="mt-5 text-lg md:text-xl text-ink-700 leading-relaxed">
-          Book a free 30-minute strategy call, or send us a message. We reply within one
-          business day and are happy to sign your NDA before any substantive disclosure.
+      <div class="mt-8 max-w-3xl">
+        <p class="eyebrow">
+          <span class="h-px w-10 bg-gold-500"></span>
+          <span>Contact</span>
+        </p>
+        <h1 class="mt-5 text-balance">
+          A conversation is the beginning of
+          <span class="italic text-navy-800">every good patent.</span>
+        </h1>
+        <p class="mt-7 text-[1.0625rem] md:text-[1.1875rem] text-ink-700 leading-[1.75]">
+          Request a complimentary 30-minute strategy call, or send a message through the
+          form. We reply within one business day and are happy to sign your NDA before any
+          substantive disclosure.
         </p>
       </div>
     </div>
   </header>
 
-  <section class="container-wide py-14 md:py-20">
-    <div class="grid gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+  <section class="container-wide py-16 md:py-24">
+    <div class="grid gap-16 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
       {/* Calendar */}
       <div>
-        <h2 class="mb-3">Schedule a call</h2>
-        <p class="text-ink-700 mb-8 leading-relaxed">
-          Pick a time that works for you. The call is free, 30 minutes, and covers:
+        <p class="eyebrow">
+          <span class="h-px w-10 bg-gold-500"></span>
+          <span>Schedule</span>
         </p>
-        <ul class="space-y-2.5 text-ink-700 mb-10">
-          <li class="flex items-start gap-3">
-            <svg width="20" height="20" viewBox="0 0 20 20" class="text-teal-600 mt-0.5 flex-shrink-0" aria-hidden="true">
-              <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-            </svg>
-            <span>An overview of your invention (NDA-friendly)</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <svg width="20" height="20" viewBox="0 0 20 20" class="text-teal-600 mt-0.5 flex-shrink-0" aria-hidden="true">
-              <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-            </svg>
-            <span>Honest initial read on what's patentable and what isn't</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <svg width="20" height="20" viewBox="0 0 20 20" class="text-teal-600 mt-0.5 flex-shrink-0" aria-hidden="true">
-              <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-            </svg>
-            <span>A practical next step — scope, timeline, and budget range</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <svg width="20" height="20" viewBox="0 0 20 20" class="text-teal-600 mt-0.5 flex-shrink-0" aria-hidden="true">
-              <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-            </svg>
-            <span>No obligation, no high-pressure sales pitch</span>
-          </li>
+        <h2 class="mt-5 mb-6">Choose a time that suits you.</h2>
+        <p class="text-[1.0625rem] text-ink-700 leading-[1.75] max-w-xl mb-10">
+          The call is complimentary, thirty minutes, and covers the essentials of your
+          matter:
+        </p>
+        <ul class="space-y-4 text-[0.9375rem] text-ink-700 mb-12 border-t border-navy-900/15">
+          {
+            points.map((p) => (
+              <li class="flex items-start gap-4 pt-4 border-b border-navy-900/12 pb-4">
+                <span class="flex-shrink-0 font-serif text-[0.875rem] text-gold-700 mt-0.5" aria-hidden="true">
+                  &#10003;
+                </span>
+                <span class="leading-[1.75]">{p}</span>
+              </li>
+            ))
+          }
         </ul>
 
         <CalendlyEmbed />
@@ -79,41 +84,46 @@ const schema = [
 
       {/* Form + contact details */}
       <div>
-        <h2 class="mb-3">Or send us a message</h2>
-        <p class="text-ink-700 mb-8 leading-relaxed">
-          If a call isn't convenient, drop us a message and we'll reply within one
-          business day.
+        <p class="eyebrow">
+          <span class="h-px w-10 bg-gold-500"></span>
+          <span>Or Write to Us</span>
+        </p>
+        <h2 class="mt-5 mb-6">Send a message.</h2>
+        <p class="text-[1.0625rem] text-ink-700 leading-[1.75] mb-10 max-w-xl">
+          If a call isn't convenient, use the form below. We reply within one business day.
         </p>
 
         <ContactForm />
 
-        <div class="mt-12 p-6 rounded-xl bg-navy-900 text-sand-50">
-          <h3 class="text-sand-50 text-base mb-4">Prefer email or phone?</h3>
-          <ul class="space-y-2.5 text-sm">
-            <li>
-              <span class="text-sand-200/60">Email: </span>
-              <a href={`mailto:${SITE.email}`} class="text-teal-300 hover:text-teal-200 underline underline-offset-2">
+        <div class="mt-14 bg-navy-900 text-paper-100 p-8 border-t-2 border-gold-500">
+          <p class="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-400 mb-4">
+            Direct Lines
+          </p>
+          <ul class="space-y-3 text-[0.875rem]">
+            <li class="flex items-baseline gap-3">
+              <span class="text-paper-200/55 text-[0.6875rem] uppercase tracking-[0.14em] w-16 flex-shrink-0">Email</span>
+              <a href={`mailto:${SITE.email}`} class="link-gold-on-dark break-all">
                 {SITE.email}
               </a>
             </li>
-            <li>
-              <span class="text-sand-200/60">Phone: </span>
-              <a href={`tel:${SITE.phone}`} class="text-teal-300 hover:text-teal-200 underline underline-offset-2">
+            <li class="flex items-baseline gap-3">
+              <span class="text-paper-200/55 text-[0.6875rem] uppercase tracking-[0.14em] w-16 flex-shrink-0">Phone</span>
+              <a href={`tel:${SITE.phone}`} class="link-gold-on-dark">
                 {SITE.phoneDisplay}
               </a>
             </li>
-            <li>
-              <span class="text-sand-200/60">LinkedIn: </span>
-              <a href={SITE.social.linkedin} class="text-teal-300 hover:text-teal-200 underline underline-offset-2" target="_blank" rel="noopener noreferrer">
+            <li class="flex items-baseline gap-3">
+              <span class="text-paper-200/55 text-[0.6875rem] uppercase tracking-[0.14em] w-16 flex-shrink-0">LinkedIn</span>
+              <a href={SITE.social.linkedin} class="link-gold-on-dark" target="_blank" rel="noopener noreferrer">
                 John Behles
               </a>
             </li>
           </ul>
-          <p class="mt-5 pt-5 border-t border-sand-100/10 text-xs text-sand-200/60 leading-relaxed">
-            <strong>Confidentiality note:</strong> Contacting us through this form or by email
-            does not, by itself, create an attorney-client relationship. Please don't include
-            highly sensitive technical details in your first message — just enough to schedule
-            a call.
+          <p class="mt-6 pt-6 border-t border-paper-100/10 text-[0.75rem] text-paper-200/60 leading-[1.75]">
+            <strong class="text-paper-200/80 uppercase tracking-[0.1em]">Confidentiality.</strong>
+            Contacting us through this form or by email does not, by itself, create an
+            attorney-client relationship. Please do not include highly sensitive technical
+            details in your first message &mdash; just enough to schedule a call.
           </p>
         </div>
       </div>

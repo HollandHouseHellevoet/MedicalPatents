@@ -1,36 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="MedicalPatents.com — Medical device patents, prosecuted with engineering precision.">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1f3a"/>
-      <stop offset="100%" stop-color="#152949"/>
-    </linearGradient>
-    <pattern id="grid" x="0" y="0" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <rect width="1200" height="630" fill="url(#grid)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="MedicalPatents.com — Patents for the people building modern medicine.">
+  <!-- Paper ground -->
+  <rect width="1200" height="630" fill="#faf6ec"/>
 
-  <g transform="translate(960 315)">
-    <circle r="220" fill="none" stroke="#1fa9a0" stroke-width="1.5" opacity="0.35"/>
-    <circle r="150" fill="none" stroke="#1fa9a0" stroke-width="1.5" opacity="0.55"/>
-    <circle r="80" fill="none" stroke="#1fa9a0" stroke-width="1.5" opacity="0.8"/>
-    <path d="M -220 0 L 220 0 M 0 -220 L 0 220" stroke="#1fa9a0" stroke-width="1" opacity="0.4"/>
-  </g>
+  <!-- Top and bottom rules in navy -->
+  <rect x="80" y="80" width="1040" height="2" fill="#081a33"/>
+  <rect x="80" y="548" width="1040" height="1" fill="#081a33" opacity="0.25"/>
 
-  <g transform="translate(80 80)">
-    <rect x="0" y="0" width="56" height="56" rx="12" fill="none" stroke="#1fa9a0" stroke-width="2.5"/>
-    <path d="M16 28h24M28 16v24" stroke="#f5f1ea" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="28" cy="28" r="8" fill="none" stroke="#1fa9a0" stroke-width="2"/>
-    <text x="76" y="36" font-family="Georgia, serif" font-size="28" font-weight="500" fill="#f5f1ea">MedicalPatents<tspan fill="#1fa9a0">.</tspan>com</text>
-  </g>
+  <!-- Gold rule below wordmark -->
+  <rect x="80" y="148" width="80" height="1.5" fill="#a5833d"/>
 
-  <text x="80" y="280" font-family="Georgia, serif" font-size="72" font-weight="450" fill="#f5f1ea">Medical device patents,</text>
-  <text x="80" y="360" font-family="Georgia, serif" font-size="72" font-style="italic" font-weight="450" fill="#1fa9a0">prosecuted with</text>
-  <text x="80" y="440" font-family="Georgia, serif" font-size="72" font-style="italic" font-weight="450" fill="#1fa9a0">engineering precision.</text>
+  <!-- Masthead eyebrow -->
+  <text x="80" y="132" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="3" fill="#68512a" font-weight="600">LEXIGENT LLC &#183; MEDICAL DEVICE PATENT PRACTICE</text>
 
-  <g transform="translate(80 530)">
-    <text font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" letter-spacing="3" fill="#1fa9a0">JOHN BEHLES, ESQ.</text>
-    <text y="30" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#f5f1ea" opacity="0.8">Registered U.S. Patent Attorney · 20+ Years · Mechanical Engineer</text>
-  </g>
+  <!-- Wordmark -->
+  <text x="80" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="500" fill="#081a33">MedicalPatents<tspan fill="#a5833d">.</tspan>com</text>
+
+  <!-- Headline -->
+  <text x="80" y="318" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="450" fill="#081a33">Patents for the people</text>
+  <text x="80" y="412" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-style="italic" font-weight="450" fill="#1a3350">building modern medicine.</text>
+
+  <!-- Attribution -->
+  <text x="80" y="508" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" letter-spacing="2.6" fill="#68512a" font-weight="600">JOHN BEHLES, ESQ.</text>
+  <text x="80" y="534" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#3a4255">Registered U.S. Patent Attorney &#183; Mechanical Engineer &#183; 20+ Years</text>
+
+  <!-- Gold corner ornaments -->
+  <path d="M 80 80 L 110 80 M 80 80 L 80 110" stroke="#a5833d" stroke-width="3" fill="none"/>
+  <path d="M 1120 80 L 1090 80 M 1120 80 L 1120 110" stroke="#a5833d" stroke-width="3" fill="none"/>
+  <path d="M 80 550 L 110 550 M 80 550 L 80 520" stroke="#a5833d" stroke-width="3" fill="none"/>
+  <path d="M 1120 550 L 1090 550 M 1120 550 L 1120 520" stroke="#a5833d" stroke-width="3" fill="none"/>
 </svg>

@@ -28,42 +28,46 @@ const schema = [
   description="Answers to the questions medtech founders and inventors most often ask about medical device patents, freedom-to-operate, fees, timelines, and confidentiality."
   schema={schema}
 >
-  <header class="bg-sand-50 border-b border-navy-900/8">
-    <div class="container-wide pt-10 pb-14">
+  <header class="bg-paper-100 border-b border-navy-900/12">
+    <div class="container-wide pt-12 pb-16">
       <BreadcrumbTrail items={[{ name: 'Home', href: '/' }, { name: 'FAQ' }]} />
-      <div class="mt-6 max-w-3xl">
-        <p class="eyebrow">Frequently asked</p>
-        <h1 class="mt-3 text-balance">Questions we hear about medical device patents.</h1>
-        <p class="mt-5 text-lg md:text-xl text-ink-700 leading-relaxed">
-          If your question isn't here, the fastest way to get an honest answer is
-          a <a class="text-teal-700 underline underline-offset-4" href="/contact">30-minute strategy call</a>.
+      <div class="mt-8 max-w-3xl">
+        <p class="eyebrow">
+          <span class="h-px w-10 bg-gold-500"></span>
+          <span>Frequently Asked</span>
+        </p>
+        <h1 class="mt-5 text-balance">Questions we hear about medical device patents.</h1>
+        <p class="mt-7 text-[1.0625rem] md:text-[1.1875rem] text-ink-700 leading-[1.75]">
+          If your question isn't here, the fastest way to get an honest answer is a
+          <a href="/contact">30-minute strategy call</a>.
         </p>
       </div>
     </div>
   </header>
 
-  <section class="container-wide py-14 md:py-20">
-    <div class="grid gap-14 lg:grid-cols-[200px_minmax(0,1fr)]">
-      <nav aria-label="FAQ categories" class="hidden lg:block sticky top-24 self-start">
-        <p class="text-xs font-semibold uppercase tracking-wider text-ink-500 mb-4">Jump to</p>
-        <ul class="space-y-2 text-sm">
+  <section class="container-wide py-16 md:py-24">
+    <div class="grid gap-16 lg:grid-cols-[220px_minmax(0,1fr)]">
+      <nav aria-label="FAQ categories" class="hidden lg:block sticky top-28 self-start border-t border-navy-900/20 pt-6">
+        <p class="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-700 mb-5">Contents</p>
+        <ol class="space-y-3 text-[0.875rem]">
           {
-            grouped.map((g) => (
-              <li>
-                <a href={`#${g.category}`} class="text-ink-700 hover:text-teal-700 transition-colors">
+            grouped.map((g, i) => (
+              <li class="flex gap-3">
+                <span class="text-ink-400 font-serif">{String(i + 1).padStart(2, '0')}</span>
+                <a href={`#${g.category}`} class="text-navy-900 hover:text-gold-700 no-underline">
                   {g.label}
                 </a>
               </li>
             ))
           }
-        </ul>
+        </ol>
       </nav>
 
-      <div class="space-y-14">
+      <div class="space-y-16">
         {
           grouped.map((g) => (
             <div id={g.category}>
-              <h2 class="mb-6">{g.label}</h2>
+              <h2 class="mb-8">{g.label}</h2>
               <FAQ items={g.items.map((i) => ({ question: i.question, answer: i.answer }))} />
             </div>
           ))

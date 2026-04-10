@@ -1,48 +1,60 @@
 ---
 import { NAV_LINKS, SITE } from '@lib/site';
-import Button from './Button.astro';
 
 const pathname = Astro.url.pathname;
 const isActive = (href: string) =>
   href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`);
 ---
 
-<header class="sticky top-0 z-40 backdrop-blur-md bg-sand-100/85 border-b border-navy-900/5">
-  <div class="container-wide flex items-center justify-between py-4 gap-6">
-    <a href="/" class="flex items-center gap-2.5 group" aria-label={`${SITE.name} home`}>
-      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="text-navy-900 group-hover:text-teal-700 transition-colors">
-        <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="1.75" />
-        <path d="M10 16h12M16 10v12" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" />
-        <circle cx="16" cy="16" r="4.25" stroke="currentColor" stroke-width="1.75" fill="none" />
-      </svg>
-      <span class="font-serif text-[1.25rem] font-medium tracking-tight text-navy-900">
-        MedicalPatents<span class="text-teal-600">.</span>com
+<header class="sticky top-0 z-40 bg-paper-100/92 backdrop-blur-md border-b border-navy-900/10">
+  {/* Top rule: firm of record */}
+  <div class="border-b border-navy-900/8 bg-navy-900 text-paper-100">
+    <div class="container-wide flex items-center justify-between py-1.5 text-[0.6875rem] tracking-[0.14em] uppercase">
+      <span class="text-paper-200/75">Lexigent&nbsp;LLC &middot; Boutique Intellectual Property Counsel</span>
+      <span class="hidden md:inline text-paper-200/60">John&nbsp;Behles,&nbsp;Esq.&nbsp;&middot;&nbsp;Registered U.S. Patent Attorney</span>
+    </div>
+  </div>
+
+  {/* Masthead row */}
+  <div class="container-wide flex items-center justify-between gap-8 py-5">
+    <a href="/" class="flex items-baseline gap-3 no-underline" aria-label={`${SITE.name} home`}>
+      <span class="font-serif text-[1.375rem] md:text-[1.5rem] font-[440] tracking-[-0.01em] text-navy-900 leading-none">
+        MedicalPatents<span class="text-gold-600">.</span>com
+      </span>
+      <span class="hidden md:inline text-[0.625rem] font-semibold uppercase tracking-[0.2em] text-ink-500 border-l border-navy-900/15 pl-3">
+        Est. Lexigent
       </span>
     </a>
 
-    <nav aria-label="Primary" class="hidden lg:flex items-center gap-1">
+    <nav aria-label="Primary" class="hidden lg:flex items-center gap-0 text-[0.8125rem] font-medium tracking-wide">
       {
-        NAV_LINKS.map((link) => (
-          <a
-            href={link.href}
-            class:list={[
-              'px-3 py-2 text-sm font-medium rounded-md transition-colors',
-              isActive(link.href)
-                ? 'text-teal-700 bg-teal-50'
-                : 'text-ink-700 hover:text-navy-900 hover:bg-navy-900/5',
-            ]}
-            aria-current={isActive(link.href) ? 'page' : undefined}
-          >
-            {link.label}
-          </a>
+        NAV_LINKS.map((link, i) => (
+          <>
+            {i > 0 && <span class="text-navy-900/15 mx-0.5" aria-hidden="true">&middot;</span>}
+            <a
+              href={link.href}
+              class:list={[
+                'px-3.5 py-2 uppercase tracking-[0.14em] no-underline transition-colors',
+                isActive(link.href)
+                  ? 'text-gold-700'
+                  : 'text-ink-700 hover:text-navy-900',
+              ]}
+              aria-current={isActive(link.href) ? 'page' : undefined}
+            >
+              {link.label}
+            </a>
+          </>
         ))
       }
     </nav>
 
     <div class="flex items-center gap-3">
-      <Button href="/contact" variant="primary" size="sm" class="hidden sm:inline-flex">
-        Schedule a Call
-      </Button>
+      <a
+        href="/contact"
+        class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 text-[0.75rem] font-semibold uppercase tracking-[0.16em] text-paper-50 bg-navy-900 border border-navy-900 hover:bg-navy-800 no-underline transition-colors"
+      >
+        Request Consultation
+      </a>
       <button
         type="button"
         class="lg:hidden p-2 -mr-2 text-navy-900"
@@ -50,25 +62,25 @@ const isActive = (href: string) =>
         data-mobile-toggle
       >
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
         </svg>
       </button>
     </div>
   </div>
 
   <div
-    class="lg:hidden border-t border-navy-900/10 bg-sand-100 hidden"
+    class="lg:hidden border-t border-navy-900/10 bg-paper-50 hidden"
     data-mobile-menu
     aria-hidden="true"
   >
-    <nav class="container-wide py-4 flex flex-col gap-1" aria-label="Mobile">
+    <nav class="container-wide py-4 flex flex-col" aria-label="Mobile">
       {
         NAV_LINKS.map((link) => (
           <a
             href={link.href}
             class:list={[
-              'px-3 py-2.5 text-base font-medium rounded-md',
-              isActive(link.href) ? 'text-teal-700 bg-teal-50' : 'text-ink-800',
+              'py-3 text-[0.9375rem] uppercase tracking-[0.14em] border-b border-navy-900/8 no-underline',
+              isActive(link.href) ? 'text-gold-700' : 'text-ink-800',
             ]}
           >
             {link.label}
@@ -77,9 +89,9 @@ const isActive = (href: string) =>
       }
       <a
         href="/contact"
-        class="mt-2 inline-flex items-center justify-center rounded-full bg-navy-900 text-sand-50 py-3 font-semibold"
+        class="mt-5 inline-flex items-center justify-center bg-navy-900 text-paper-50 py-3.5 text-[0.8125rem] font-semibold uppercase tracking-[0.16em] no-underline"
       >
-        Schedule a Call
+        Request Consultation
       </a>
     </nav>
   </div>

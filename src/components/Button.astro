@@ -1,4 +1,11 @@
 ---
+/**
+ * Button — classical, institutional, square-cornered.
+ *
+ * Primary: deep navy with gold underline-on-hover
+ * Secondary: ivory on navy (used inside dark sections)
+ * Ghost: outlined navy link-button
+ */
 type Variant = 'primary' | 'secondary' | 'ghost';
 type Size = 'sm' | 'md' | 'lg';
 
@@ -23,21 +30,21 @@ const {
 } = Astro.props;
 
 const base =
-  'inline-flex items-center justify-center gap-2 font-semibold rounded-full transition-all duration-200 will-change-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-teal-500';
+  'group/btn relative inline-flex items-center justify-center gap-2.5 font-sans font-medium tracking-wide no-underline transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-gold-500';
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-navy-900 text-sand-50 hover:bg-navy-800 hover:shadow-lg focus-visible:ring-offset-sand-100',
+    'bg-navy-900 text-paper-50 border border-navy-900 hover:bg-navy-800 hover:border-navy-800 focus-visible:ring-offset-paper-100',
   secondary:
-    'bg-teal-600 text-white hover:bg-teal-700 hover:shadow-lg focus-visible:ring-offset-sand-100',
+    'bg-paper-50 text-navy-900 border border-paper-50 hover:bg-gold-100 hover:border-gold-100 focus-visible:ring-offset-navy-900',
   ghost:
-    'bg-transparent text-navy-900 border border-navy-900/15 hover:bg-navy-900/5 hover:border-navy-900/30',
+    'bg-transparent text-navy-900 border border-navy-900/30 hover:border-navy-900 hover:bg-navy-900/[0.03] focus-visible:ring-offset-paper-100',
 };
 
 const sizes: Record<Size, string> = {
-  sm: 'px-4 py-2 text-sm',
-  md: 'px-6 py-3 text-[0.95rem]',
-  lg: 'px-8 py-4 text-base',
+  sm: 'px-5 py-2.5 text-[0.8125rem]',
+  md: 'px-7 py-3.5 text-[0.875rem]',
+  lg: 'px-9 py-4 text-[0.9375rem]',
 };
 
 const classes = `${base} ${variants[variant]} ${sizes[size]} ${klass}`;

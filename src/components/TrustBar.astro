@@ -1,65 +1,48 @@
 ---
-const items = [
+/**
+ * TrustBar — classical institutional pillar rail.
+ * Serif numerals + small-caps labels, hairline dividers, no icon chrome.
+ */
+const pillars = [
   {
-    label: 'USPTO Registered',
-    sub: 'Patent Practitioner',
-    icon: 'shield',
+    figure: 'USPTO',
+    label: 'Registered Patent Practitioner',
   },
   {
-    label: '20+ Years',
-    sub: 'IP Practice',
-    icon: 'clock',
+    figure: '20+',
+    label: 'Years of Medical Device IP Practice',
   },
   {
-    label: 'Engineer + Attorney',
-    sub: 'B.S. M.E., J.D.',
-    icon: 'bolt',
+    figure: 'M.E. + J.D.',
+    label: 'Engineer and Attorney',
   },
   {
-    label: 'Medtech Focused',
-    sub: 'PhyCap Legal Advisor',
-    icon: 'pulse',
+    figure: 'Medtech',
+    label: 'Exclusive Focus · PhyCap Legal Advisor',
   },
 ];
-
-const icons: Record<string, string> = {
-  shield: 'M12 2l7 3v6c0 5-3.5 9-7 11-3.5-2-7-6-7-11V5l7-3z',
-  clock: 'M12 6v6l4 2',
-  bolt: 'M13 2L3 14h9l-1 8 10-12h-9l1-8z',
-  pulse: 'M3 12h4l3-9 4 18 3-9h4',
-};
 ---
 
-<div class="bg-navy-900 text-sand-100 border-y border-navy-800">
-  <div class="container-wide py-8 grid grid-cols-2 md:grid-cols-4 gap-6">
-    {
-      items.map((item) => (
-        <div class="flex items-center gap-4">
-          <div class="flex-shrink-0 w-11 h-11 rounded-full bg-teal-600/20 ring-1 ring-teal-500/40 flex items-center justify-center text-teal-300">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              {item.icon === 'shield' && (
-                <path d={icons.shield} stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-              )}
-              {item.icon === 'clock' && (
-                <>
-                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75" fill="none" />
-                  <path d={icons.clock} stroke="currentColor" stroke-width="1.75" stroke-linecap="round" fill="none" />
-                </>
-              )}
-              {item.icon === 'bolt' && (
-                <path d={icons.bolt} stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" fill="none" />
-              )}
-              {item.icon === 'pulse' && (
-                <path d={icons.pulse} stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-              )}
-            </svg>
+<section class="bg-navy-900 text-paper-100 border-y border-navy-900">
+  <div class="container-wide py-14 md:py-16">
+    <p class="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-400">
+      <span class="inline-block h-px w-10 align-middle bg-gold-500 mr-3"></span>
+      Credentials of Record
+    </p>
+
+    <dl class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-y-10 gap-x-8 md:divide-x md:divide-paper-100/15">
+      {
+        pillars.map((p, i) => (
+          <div class={`${i > 0 ? 'md:pl-8' : ''}`}>
+            <dt class="font-serif text-3xl md:text-[2rem] text-paper-50 font-[450] leading-none tracking-tight">
+              {p.figure}
+            </dt>
+            <dd class="mt-3 text-[0.75rem] md:text-[0.8125rem] uppercase tracking-[0.14em] text-paper-200/75 leading-snug">
+              {p.label}
+            </dd>
           </div>
-          <div>
-            <div class="font-serif text-lg text-sand-50 leading-tight">{item.label}</div>
-            <div class="text-xs text-sand-200/70 mt-0.5">{item.sub}</div>
-          </div>
-        </div>
-      ))
-    }
+        ))
+      }
+    </dl>
   </div>
-</div>
+</section>

@@ -4,20 +4,27 @@ import Button from '@components/Button.astro';
 ---
 
 <BaseLayout
-  title="Page not found"
+  title="Page Not Found"
   description="The page you requested could not be found."
   noindex={true}
 >
-  <section class="container-wide py-24 md:py-32 text-center">
-    <p class="eyebrow">404</p>
-    <h1 class="mt-4">We can't find that page.</h1>
-    <p class="mt-5 text-lg text-ink-700 max-w-xl mx-auto">
-      The link may be broken, or the page may have been moved. Let's get you back on track.
+  <section class="container-wide py-28 md:py-40 text-center">
+    <p class="eyebrow justify-center">
+      <span class="h-px w-10 bg-gold-500"></span>
+      <span>Error 404</span>
     </p>
-    <div class="mt-8 flex justify-center gap-3 flex-wrap">
-      <Button href="/" variant="primary">Go to home</Button>
-      <Button href="/insights" variant="ghost">Browse insights</Button>
-      <Button href="/contact" variant="ghost">Contact us</Button>
+    <h1 class="mt-6">
+      We cannot locate
+      <span class="italic text-navy-800">that page.</span>
+    </h1>
+    <p class="mt-7 text-[1.0625rem] text-ink-700 max-w-xl mx-auto leading-[1.75]">
+      The link may be broken, or the page may have been moved. Let us get you back on the
+      record.
+    </p>
+    <div class="mt-10 flex justify-center gap-4 flex-wrap">
+      <Button href="/" variant="primary">Return Home</Button>
+      <Button href="/insights" variant="ghost">Browse Insights</Button>
+      <Button href="/contact" variant="ghost">Contact the Firm</Button>
     </div>
   </section>
 </BaseLayout>

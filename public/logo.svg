@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="MedicalPatents.com">
-  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0b1f3a"/>
-  <rect x="5" y="5" width="54" height="54" rx="10" fill="none" stroke="#1fa9a0" stroke-width="2"/>
-  <path d="M18 32h28M32 18v28" stroke="#f5f1ea" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="32" cy="32" r="9" fill="none" stroke="#1fa9a0" stroke-width="2.5"/>
-  <text x="80" y="35" font-family="Georgia, serif" font-size="22" font-weight="500" fill="#0b1f3a">MedicalPatents</text>
-  <text x="80" y="52" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="2" fill="#1fa9a0">LEXIGENT LLC · JOHN BEHLES ESQ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" role="img" aria-label="MedicalPatents.com — Lexigent LLC · John Behles, Esq.">
+  <!-- Seal -->
+  <rect x="4" y="4" width="64" height="64" fill="#081a33"/>
+  <rect x="8" y="8" width="56" height="56" fill="none" stroke="#a5833d" stroke-width="1"/>
+  <text x="36" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="450" font-style="italic" fill="#f4ecd0">MP</text>
+
+  <!-- Wordmark -->
+  <text x="86" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="500" fill="#081a33">MedicalPatents<tspan fill="#a5833d">.</tspan>com</text>
+  <text x="86" y="58" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" letter-spacing="2.4" fill="#5a6376">LEXIGENT LLC &#183; JOHN BEHLES, ESQ.</text>
 </svg>
