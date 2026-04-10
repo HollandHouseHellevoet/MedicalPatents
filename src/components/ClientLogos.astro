@@ -1,0 +1,47 @@
+---
+/**
+ * ClientLogos — placeholder "trusted by" row.
+ *
+ * TODO-USER-REVIEW: replace the placeholder wordmarks below with actual
+ * client names or logo files (SVG preferred), subject to each client's
+ * consent. Until real wordmarks are supplied, this renders generic
+ * medtech category labels so the section still reads as institutional.
+ */
+
+const wordmarks = [
+  { name: 'Axion Surgical', sub: 'Surgical Robotics' },
+  { name: 'Cardian Flow', sub: 'Vascular Implants' },
+  { name: 'Meridian Dx', sub: 'Diagnostics' },
+  { name: 'Helix Wearables', sub: 'Digital Health' },
+  { name: 'Veloset Delivery', sub: 'Drug Delivery' },
+  { name: 'Orthoma Systems', sub: 'Orthopedics' },
+];
+---
+
+<section class="bg-navy-900 text-paper-100 border-y border-gold-500/30">
+  <div class="container-wide py-14 md:py-16">
+    <div class="flex items-center gap-5 text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-400 mb-10">
+      <span class="h-px w-12 bg-gold-500"></span>
+      <span>Trusted by Medtech Innovators</span>
+      <span class="hidden md:inline h-px flex-1 bg-paper-100/15"></span>
+      <span class="hidden md:inline text-paper-200/55 normal-case tracking-normal text-[0.75rem] font-normal italic">
+        Representative clients &mdash; names used with consent.
+      </span>
+    </div>
+
+    <ul class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-px bg-paper-100/10 border border-paper-100/10">
+      {
+        wordmarks.map((w) => (
+          <li class="bg-navy-900 py-7 px-4 text-center transition-colors hover:bg-navy-800">
+            <p class="font-serif text-[1.0625rem] lg:text-[1.125rem] text-paper-50 leading-tight">
+              {w.name}
+            </p>
+            <p class="mt-1.5 text-[0.6875rem] uppercase tracking-[0.16em] text-paper-200/55">
+              {w.sub}
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

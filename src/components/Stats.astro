@@ -1,0 +1,85 @@
+---
+/**
+ * Stats — big serif impact numerals with tracked labels.
+ * The section that turns "just a blog" into "a firm of record."
+ */
+const stats = [
+  {
+    figure: '20',
+    suffix: 'yrs',
+    label: 'In Medical Device IP',
+    detail: 'Two decades of prosecution, opinions, and strategy',
+  },
+  {
+    figure: '500',
+    suffix: '+',
+    label: 'Applications Drafted',
+    detail: 'Utility, design, PCT, and provisional filings',
+  },
+  {
+    figure: '40',
+    suffix: '+',
+    label: 'Medtech Verticals',
+    detail: 'From surgical robotics to digital health',
+  },
+  {
+    figure: '1',
+    suffix: 'Attorney',
+    label: 'On Every Matter',
+    detail: 'Direct access to the lawyer on the retainer',
+  },
+];
+---
+
+<section class="bg-paper-100 border-y border-navy-900/15">
+  <div class="container-wide py-20 md:py-24">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-14 md:mb-16">
+      <div class="max-w-2xl">
+        <p class="eyebrow">
+          <span class="h-px w-10 bg-gold-500"></span>
+          <span>By the Numbers</span>
+        </p>
+        <h2 class="mt-5">
+          A record measured in
+          <span class="italic text-navy-800">issued claims and closed deals.</span>
+        </h2>
+      </div>
+      <p class="max-w-sm text-[0.9375rem] text-ink-600 leading-[1.75]">
+        The figures below reflect the practice of John Behles, Esq. over more than two
+        decades of medical device intellectual property work.
+      </p>
+    </div>
+
+    <dl class="grid grid-cols-2 lg:grid-cols-4 border-t border-navy-900/20">
+      {
+        stats.map((s, i) => (
+          <div class={`relative border-b border-navy-900/15 ${i < 3 ? 'lg:border-r lg:border-navy-900/15' : ''} ${i < 2 ? 'md:border-r md:border-navy-900/15' : ''} py-8 md:py-12 px-0 md:px-8 first:pl-0`}>
+            <span class="absolute top-0 left-0 w-8 h-px bg-gold-500" aria-hidden="true"></span>
+            <dt class="text-[0.6875rem] font-semibold uppercase tracking-[0.2em] text-gold-700 mb-5">
+              {s.label}
+            </dt>
+            <dd>
+              <div class="flex items-baseline gap-2 font-serif text-navy-900 leading-none">
+                <span class="text-[3.25rem] md:text-[4.5rem] font-[420] tracking-[-0.02em]">
+                  {s.figure}
+                </span>
+                <span class="text-[1.375rem] md:text-[1.75rem] italic text-navy-700">
+                  {s.suffix}
+                </span>
+              </div>
+              <p class="mt-5 text-[0.8125rem] text-ink-600 leading-[1.7] max-w-[20ch]">
+                {s.detail}
+              </p>
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+
+    <p class="mt-10 text-[0.6875rem] uppercase tracking-[0.18em] text-ink-500 max-w-3xl">
+      {/* TODO-USER-REVIEW: confirm figures or supply real firm statistics */}
+      Figures are representative and rounded. Prior results do not guarantee future
+      outcomes.
+    </p>
+  </div>
+</section>

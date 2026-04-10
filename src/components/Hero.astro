@@ -1,87 +1,97 @@
 ---
-import Button from './Button.astro';
-import { ATTORNEY, SITE } from '@lib/site';
+import PatentFigure from './PatentFigure.astro';
+import { ATTORNEY } from '@lib/site';
 ---
 
-<section class="relative bg-paper-100 border-b border-navy-900/10">
-  <div class="container-wide pt-14 md:pt-20 pb-20 md:pb-28">
-    {/* Masthead rule */}
-    <div class="flex items-center gap-5 text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-700 fade-up">
-      <span class="h-px w-12 bg-gold-500"></span>
-      <span>Lexigent LLC &middot; Medical Device Patent Practice</span>
+<section class="relative bg-navy-900 text-paper-100 overflow-hidden">
+  {/* Paper-colored grid overlay — patent-drawing background */}
+  <svg
+    class="absolute inset-0 w-full h-full opacity-[0.06] pointer-events-none"
+    aria-hidden="true"
+    preserveAspectRatio="xMidYMid slice"
+  >
+    <defs>
+      <pattern id="heroGrid" x="0" y="0" width="56" height="56" patternUnits="userSpaceOnUse">
+        <path d="M 56 0 L 0 0 0 56" fill="none" stroke="#f4ecd0" stroke-width="0.75" />
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#heroGrid)" />
+  </svg>
+
+  {/* Gold corner ornaments */}
+  <span class="absolute top-8 left-8 w-10 h-10 border-l border-t border-gold-500/70 pointer-events-none" aria-hidden="true"></span>
+  <span class="absolute top-8 right-8 w-10 h-10 border-r border-t border-gold-500/70 pointer-events-none" aria-hidden="true"></span>
+  <span class="absolute bottom-8 left-8 w-10 h-10 border-l border-b border-gold-500/70 pointer-events-none" aria-hidden="true"></span>
+  <span class="absolute bottom-8 right-8 w-10 h-10 border-r border-b border-gold-500/70 pointer-events-none" aria-hidden="true"></span>
+
+  <div class="container-wide pt-20 md:pt-24 pb-24 md:pb-32 relative">
+    {/* Top masthead */}
+    <div class="flex items-center justify-between gap-6 pb-10 border-b border-paper-100/15 fade-up">
+      <div class="flex items-center gap-4 text-[0.6875rem] font-semibold uppercase tracking-[0.24em] text-gold-400">
+        <span class="h-px w-12 bg-gold-500"></span>
+        <span>Lexigent LLC &middot; Since 2005</span>
+      </div>
+      <div class="hidden md:block text-[0.6875rem] uppercase tracking-[0.22em] text-paper-200/55">
+        U.S. Patent &amp; Trademark Office &middot; Reg. Practitioner
+      </div>
     </div>
 
-    <div class="mt-9 grid gap-12 lg:gap-16 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] items-start">
+    <div class="pt-14 md:pt-20 grid gap-14 lg:gap-20 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] items-start">
       {/* Headline column */}
       <div>
-        <h1 class="fade-up fade-up-delay-1 text-balance">
-          Patents for the people
-          <span class="block italic text-navy-800">building modern medicine.</span>
-        </h1>
-
-        <p class="mt-8 max-w-xl text-[1.0625rem] md:text-[1.125rem] text-ink-700 leading-[1.75] fade-up fade-up-delay-2">
-          Led by {ATTORNEY.name}, {ATTORNEY.honorific} — a registered U.S. patent
-          attorney and mechanical engineer — {SITE.name} advises medical device
-          innovators, medtech founders, and physician-inventors from first
-          provisional through issued claim, licensing, and enforcement.
+        <p class="text-[0.6875rem] font-semibold uppercase tracking-[0.28em] text-gold-400 fade-up">
+          Medical Device Patent Practice
         </p>
 
-        <div class="mt-10 flex flex-wrap items-center gap-5 fade-up fade-up-delay-3">
-          <Button href="/contact" variant="primary" size="lg">
+        <h1 class="mt-7 text-paper-50 fade-up fade-up-delay-1 text-balance" style="font-size: clamp(2.75rem, 1.6rem + 4.5vw, 5.25rem); font-weight: 420; line-height: 1.04;">
+          Patents for the people
+          <span class="block italic text-gold-300">building modern medicine.</span>
+        </h1>
+
+        <p class="mt-10 max-w-xl text-[1.0625rem] md:text-[1.1875rem] text-paper-200/85 leading-[1.75] fade-up fade-up-delay-2">
+          Led by <span class="text-paper-50 font-medium">{ATTORNEY.name}, {ATTORNEY.honorific}</span>
+          &mdash; a registered U.S. patent attorney and mechanical engineer with two decades
+          at the intersection of medical device innovation and intellectual property law.
+        </p>
+
+        <div class="mt-12 flex flex-wrap items-center gap-5 fade-up fade-up-delay-3">
+          <a
+            href="/contact"
+            class="inline-flex items-center gap-3 px-9 py-4 bg-paper-50 text-navy-900 border border-paper-50 text-[0.8125rem] font-semibold uppercase tracking-[0.2em] no-underline hover:bg-gold-200 hover:border-gold-200 transition-colors"
+          >
             Request a Strategy Call
-          </Button>
-          <Button href="/about" variant="ghost" size="lg">
+            <svg width="14" height="10" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+              <path d="M1 6h13M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a
+            href="/about"
+            class="inline-flex items-center gap-3 px-9 py-4 text-paper-100 border border-paper-100/40 text-[0.8125rem] font-semibold uppercase tracking-[0.2em] no-underline hover:bg-paper-100/5 hover:border-paper-100 transition-colors"
+          >
             About John Behles
-          </Button>
+          </a>
         </div>
 
-        <p class="mt-7 text-[0.8125rem] text-ink-500 fade-up fade-up-delay-3">
-          Complimentary 30-minute consultation &middot; NDA on request &middot; Reply within one business day
+        <p class="mt-8 text-[0.75rem] uppercase tracking-[0.18em] text-paper-200/55 fade-up fade-up-delay-3">
+          Complimentary 30-Minute Call &middot; NDA on Request &middot; Reply Within One Business Day
         </p>
       </div>
 
-      {/* Credentials column — classical institutional chip rail */}
-      <aside
-        aria-label="Credentials at a glance"
-        class="fade-up fade-up-delay-2 border-t border-navy-900/15 lg:border-t-0 lg:border-l lg:pl-12 lg:pt-2 pt-10"
-      >
-        <p class="eyebrow">Credentials</p>
+      {/* Patent drawing column */}
+      <div class="fade-up fade-up-delay-2 relative">
+        <div class="relative border border-paper-100/25 p-8 md:p-10 bg-navy-900">
+          {/* Corner pins */}
+          <span class="absolute -top-px -left-px w-4 h-4 border-l-2 border-t-2 border-gold-500" aria-hidden="true"></span>
+          <span class="absolute -top-px -right-px w-4 h-4 border-r-2 border-t-2 border-gold-500" aria-hidden="true"></span>
+          <span class="absolute -bottom-px -left-px w-4 h-4 border-l-2 border-b-2 border-gold-500" aria-hidden="true"></span>
+          <span class="absolute -bottom-px -right-px w-4 h-4 border-r-2 border-b-2 border-gold-500" aria-hidden="true"></span>
 
-        <dl class="mt-6 space-y-6">
-          <div>
-            <dt class="text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-ink-500">
-              Admitted to Practice
-            </dt>
-            <dd class="mt-1.5 font-serif text-[1.0625rem] text-navy-900">
-              USPTO Registered Patent Practitioner
-            </dd>
-          </div>
-          <div>
-            <dt class="text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-ink-500">
-              Experience
-            </dt>
-            <dd class="mt-1.5 font-serif text-[1.0625rem] text-navy-900">
-              {ATTORNEY.yearsOfExperience}+ Years, Medical Device IP
-            </dd>
-          </div>
-          <div>
-            <dt class="text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-ink-500">
-              Technical Background
-            </dt>
-            <dd class="mt-1.5 font-serif text-[1.0625rem] text-navy-900">
-              B.S. Mechanical Engineering &middot; J.D.
-            </dd>
-          </div>
-          <div>
-            <dt class="text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-ink-500">
-              Advisory
-            </dt>
-            <dd class="mt-1.5 font-serif text-[1.0625rem] text-navy-900">
-              Legal Advisor, PhyCap Fund
-            </dd>
-          </div>
-        </dl>
-      </aside>
+          <PatentFigure variant="pump" figureLabel="Fig. 1" tone="paper" class="w-full aspect-square" />
+        </div>
+        <p class="mt-5 text-[0.6875rem] uppercase tracking-[0.2em] text-paper-200/55 text-center">
+          Representative Patent Figure &middot; Fluid Delivery Mechanism
+        </p>
+      </div>
     </div>
   </div>
 </section>

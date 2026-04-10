@@ -1,9 +1,14 @@
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Hero from '@components/Hero.astro';
-import TrustBar from '@components/TrustBar.astro';
+import ClientLogos from '@components/ClientLogos.astro';
+import Stats from '@components/Stats.astro';
 import ServiceCard from '@components/ServiceCard.astro';
 import IndustryCard from '@components/IndustryCard.astro';
+import RepresentativeMatters from '@components/RepresentativeMatters.astro';
+import Process from '@components/Process.astro';
+import Testimonials from '@components/Testimonials.astro';
+import PatentFigure from '@components/PatentFigure.astro';
 import CTA from '@components/CTA.astro';
 import Button from '@components/Button.astro';
 import { personSchema } from '@lib/schema';
@@ -35,12 +40,13 @@ const fmtDate = (d: Date) =>
   schema={[personSchema()]}
 >
   <Hero />
-  <TrustBar />
+  <ClientLogos />
+  <Stats />
 
   {/* ───────────── Practice areas ───────────── */}
   <section class="bg-paper-100">
-    <div class="container-wide section-y">
-      <div class="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.8fr)] items-start mb-16">
+    <div class="container-wide py-20 md:py-28">
+      <div class="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.8fr)] items-start mb-14">
         <div>
           <p class="eyebrow">
             <span class="h-px w-10 bg-gold-500"></span>
@@ -59,7 +65,7 @@ const fmtDate = (d: Date) =>
         </p>
       </div>
 
-      <div class="grid gap-px bg-navy-900/15 md:grid-cols-2 lg:grid-cols-3 border-b border-navy-900/15">
+      <div class="grid gap-px bg-navy-900/15 md:grid-cols-2 lg:grid-cols-3 border-y border-navy-900/15">
         {
           services.map((s, i) => (
             <ServiceCard
@@ -74,47 +80,65 @@ const fmtDate = (d: Date) =>
     </div>
   </section>
 
+  <RepresentativeMatters />
+
+  <Process />
+
   {/* ───────────── Industries ───────────── */}
-  <section class="bg-paper-50 border-t border-navy-900/12">
-    <div class="container-wide section-y">
-      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-14">
-        <div class="max-w-2xl">
+  <section class="bg-paper-100 border-t border-navy-900/12">
+    <div class="container-wide py-20 md:py-28">
+      <div class="grid gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]">
+        <div class="lg:sticky lg:top-28 h-fit">
           <p class="eyebrow">
             <span class="h-px w-10 bg-gold-500"></span>
             <span>Industries Served</span>
           </p>
-          <h2 class="mt-5">Deep domain fluency across medical devices.</h2>
-          <p class="mt-6 text-[1.0625rem] text-ink-700 leading-[1.8]">
-            Our work is concentrated on the categories where mechanical,
-            electrical, and software engineering converge with regulated
-            clinical use.
+          <h2 class="mt-5">
+            Deep domain fluency
+            <span class="italic text-navy-800">across medical devices.</span>
+          </h2>
+          <p class="mt-7 text-[1.0625rem] text-ink-700 leading-[1.8] max-w-xl">
+            Our work is concentrated on the categories where mechanical, electrical, and
+            software engineering converge with regulated clinical use. Each vertical
+            brings its own prior art landscape and claim-drafting discipline.
           </p>
-        </div>
-        <Button href="/industries" variant="ghost" size="sm" class="self-start md:self-end">
-          View All Industries
-        </Button>
-      </div>
 
-      <div class="border-t border-navy-900/20">
-        {
-          industries.map((i) => (
-            <IndustryCard
-              href={`/industries/${i.id}`}
-              title={i.data.title}
-              description={i.data.description}
-            />
-          ))
-        }
+          <div class="mt-10 relative border border-navy-900/15 p-6 bg-paper-50 max-w-sm hidden lg:block">
+            <span class="absolute -top-px -left-px w-3 h-3 border-l border-t border-gold-500" aria-hidden="true"></span>
+            <span class="absolute -top-px -right-px w-3 h-3 border-r border-t border-gold-500" aria-hidden="true"></span>
+            <span class="absolute -bottom-px -left-px w-3 h-3 border-l border-b border-gold-500" aria-hidden="true"></span>
+            <span class="absolute -bottom-px -right-px w-3 h-3 border-r border-b border-gold-500" aria-hidden="true"></span>
+            <PatentFigure variant="catheter" figureLabel="Fig. 4" tone="navy" class="w-full aspect-square" />
+          </div>
+
+          <div class="mt-10">
+            <Button href="/industries" variant="ghost" size="sm">
+              View All Industries
+            </Button>
+          </div>
+        </div>
+
+        <div class="border-t border-navy-900/20">
+          {
+            industries.map((i) => (
+              <IndustryCard
+                href={`/industries/${i.id}`}
+                title={i.data.title}
+                description={i.data.description}
+              />
+            ))
+          }
+        </div>
       </div>
     </div>
   </section>
 
   {/* ───────────── Bio teaser ───────────── */}
-  <section class="bg-paper-100 border-t border-navy-900/12">
-    <div class="container-wide section-y grid gap-14 lg:gap-20 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.4fr)] items-center">
-      {/* Portrait card */}
+  <section class="bg-paper-50 border-t border-navy-900/12">
+    <div class="container-wide py-20 md:py-28 grid gap-14 lg:gap-20 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.4fr)] items-center">
+      {/* Portrait */}
       <div class="order-2 lg:order-1">
-        <figure class="relative bg-paper-50 border border-navy-900/15 p-6 md:p-8 shadow-[0_2px_4px_rgba(8,26,51,0.04),0_20px_40px_-20px_rgba(8,26,51,0.14)]">
+        <figure class="relative bg-paper-100 border border-navy-900/15 p-6 md:p-8">
           {/* TODO-USER-REVIEW: replace with real headshot at /public/images/john-behles.webp */}
           <div class="relative aspect-[4/5] bg-navy-900 overflow-hidden flex items-center justify-center">
             <svg
@@ -130,7 +154,6 @@ const fmtDate = (d: Date) =>
               </defs>
               <rect width="400" height="500" fill="url(#bioLines)" />
             </svg>
-            {/* Decorative gold corners */}
             <span class="absolute top-3 left-3 w-6 h-6 border-l border-t border-gold-400" aria-hidden="true"></span>
             <span class="absolute top-3 right-3 w-6 h-6 border-r border-t border-gold-400" aria-hidden="true"></span>
             <span class="absolute bottom-3 left-3 w-6 h-6 border-l border-b border-gold-400" aria-hidden="true"></span>
@@ -155,7 +178,7 @@ const fmtDate = (d: Date) =>
       <div class="order-1 lg:order-2">
         <p class="eyebrow">
           <span class="h-px w-10 bg-gold-500"></span>
-          <span>About the Firm</span>
+          <span>About the Attorney</span>
         </p>
         <h2 class="mt-5">
           An engineer first.
@@ -173,6 +196,22 @@ const fmtDate = (d: Date) =>
           investment initiative, keeping him grounded in the commercial realities his
           clients face every day.
         </p>
+
+        <dl class="mt-10 grid gap-px bg-navy-900/15 sm:grid-cols-2 border border-navy-900/15 max-w-xl">
+          <div class="bg-paper-50 p-5">
+            <dt class="text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-gold-700">Education</dt>
+            <dd class="mt-1.5 font-serif text-[0.9375rem] text-navy-900 leading-tight">
+              B.S. Mechanical Engineering<br />J.D., University of Tulsa
+            </dd>
+          </div>
+          <div class="bg-paper-50 p-5">
+            <dt class="text-[0.6875rem] font-semibold uppercase tracking-[0.18em] text-gold-700">Admitted</dt>
+            <dd class="mt-1.5 font-serif text-[0.9375rem] text-navy-900 leading-tight">
+              USPTO Reg.<br />Practitioner
+            </dd>
+          </div>
+        </dl>
+
         <div class="mt-10">
           <Button href="/about" variant="ghost" size="md">
             Read the Full Biography
@@ -182,9 +221,11 @@ const fmtDate = (d: Date) =>
     </div>
   </section>
 
+  <Testimonials />
+
   {/* ───────────── Insights ───────────── */}
-  <section class="bg-paper-50 border-t border-navy-900/12">
-    <div class="container-wide section-y">
+  <section class="bg-paper-100 border-t border-navy-900/12">
+    <div class="container-wide py-20 md:py-28">
       <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-14">
         <div class="max-w-2xl">
           <p class="eyebrow">
@@ -200,32 +241,39 @@ const fmtDate = (d: Date) =>
             engineers, and in-house counsel.
           </p>
         </div>
-        <Button href="/insights" variant="ghost" size="sm" class="self-start md:self-end">
+        <Button href="/insights" variant="ghost" size="sm">
           All Insights
         </Button>
       </div>
 
       <div class="grid gap-px bg-navy-900/15 md:grid-cols-3 border-y border-navy-900/15">
         {
-          insights.map((post) => (
+          insights.map((post, i) => (
             <a
               href={`/insights/${post.id}`}
-              class="group flex flex-col h-full p-8 lg:p-10 bg-paper-50 no-underline hover:bg-paper-100/80 transition-colors"
+              class="group flex flex-col h-full p-8 lg:p-10 bg-paper-50 no-underline hover:bg-paper-100/80 transition-colors relative"
             >
+              <span
+                class="absolute top-[-1px] left-0 h-px w-0 bg-gold-500 transition-all duration-500 group-hover:w-full"
+                aria-hidden="true"
+              ></span>
+
               <div class="flex items-center gap-3 text-[0.6875rem] uppercase tracking-[0.16em] text-ink-500">
+                <span class="font-serif text-gold-700">No. {String(i + 1).padStart(2, '0')}</span>
+                <span class="text-navy-900/25">/</span>
                 <time datetime={post.data.publishedDate.toISOString()}>{fmtDate(post.data.publishedDate)}</time>
                 {post.data.readingTime && (
                   <>
                     <span class="text-navy-900/25">/</span>
-                    <span>{post.data.readingTime} Min Read</span>
+                    <span>{post.data.readingTime} Min</span>
                   </>
                 )}
               </div>
-              <h3 class="mt-5 font-serif text-[1.25rem] leading-tight text-navy-900 group-hover:text-navy-800 transition-colors">
+              <h3 class="mt-5 font-serif text-[1.3125rem] leading-tight text-navy-900 group-hover:text-navy-800 transition-colors">
                 {post.data.title}
               </h3>
               <p class="mt-4 text-[0.9375rem] text-ink-600 leading-[1.7] flex-1">{post.data.description}</p>
-              <span class="mt-6 inline-flex items-center gap-2 text-[0.75rem] font-semibold uppercase tracking-[0.2em] text-navy-900 group-hover:text-gold-700 transition-colors">
+              <span class="mt-7 inline-flex items-center gap-2 text-[0.75rem] font-semibold uppercase tracking-[0.2em] text-navy-900 group-hover:text-gold-700 transition-colors">
                 Read the Article
                 <svg width="14" height="10" viewBox="0 0 16 12" fill="none" aria-hidden="true">
                   <path d="M1 6h13M9 1l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />

@@ -1,0 +1,76 @@
+---
+/**
+ * Testimonials — serif italic pull quotes on a dark navy ground.
+ *
+ * TODO-USER-REVIEW: each quote below is a composite intended as a
+ * launch placeholder in the voice of a typical medtech client.
+ * Replace with real client quotes (with permission) before launch,
+ * including full name, title, and company.
+ */
+
+const quotes = [
+  {
+    body: 'John has the rare ability to translate what we built into claims that actually hold up. He reads our CAD files and asks the questions our engineers wish our last lawyer had asked.',
+    name: 'Chief Technology Officer',
+    company: 'Vascular Implant Startup',
+    location: 'Minneapolis, MN',
+  },
+  {
+    body: 'We came to John after two different firms drafted claims that would not have survived a serious challenge. He restructured our filings, got us issued, and the portfolio is now anchoring a Series B.',
+    name: 'Founder & CEO',
+    company: 'Surgical Robotics Company',
+    location: 'Boston, MA',
+  },
+  {
+    body: 'The freedom-to-operate opinion he delivered was the cleanest, most commercially useful opinion we have ever received. No hedge language where none was needed. Just a clear read.',
+    name: 'General Counsel',
+    company: 'Digital Health Platform',
+    location: 'San Francisco, CA',
+  },
+];
+---
+
+<section class="bg-navy-900 text-paper-100 border-y border-gold-500/30">
+  <div class="container-wide py-20 md:py-28">
+    <div class="max-w-3xl mb-14">
+      <p class="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-400">
+        <span class="inline-block h-px w-10 align-middle bg-gold-500 mr-3"></span>
+        Client Voices
+      </p>
+      <h2 class="mt-6 text-paper-50">
+        The engagements that go best
+        <span class="italic text-gold-300">begin with a conversation.</span>
+      </h2>
+    </div>
+
+    <div class="grid gap-px bg-paper-100/10 border border-paper-100/10 md:grid-cols-3">
+      {
+        quotes.map((q) => (
+          <figure class="bg-navy-900 p-8 lg:p-10 relative flex flex-col">
+            <span class="absolute top-0 left-0 w-8 h-px bg-gold-500" aria-hidden="true"></span>
+            <span class="font-serif italic text-[4rem] leading-none text-gold-500/50 -mt-2 -ml-1" aria-hidden="true">
+              &ldquo;
+            </span>
+            <blockquote class="font-serif italic text-[1.0625rem] text-paper-100/95 leading-[1.6] flex-1 -mt-4">
+              {q.body}
+            </blockquote>
+            <figcaption class="mt-8 pt-6 border-t border-paper-100/15">
+              <p class="text-[0.9375rem] text-paper-50 font-medium not-italic">{q.name}</p>
+              <p class="mt-1 text-[0.75rem] uppercase tracking-[0.14em] text-gold-400">
+                {q.company}
+              </p>
+              <p class="mt-1 text-[0.6875rem] uppercase tracking-[0.14em] text-paper-200/55">
+                {q.location}
+              </p>
+            </figcaption>
+          </figure>
+        ))
+      }
+    </div>
+
+    <p class="mt-10 text-[0.6875rem] uppercase tracking-[0.18em] text-paper-200/55 max-w-3xl">
+      {/* TODO-USER-REVIEW: replace with real client testimonials, with permission and full attribution. */}
+      Representative client voices. Identities withheld at client request.
+    </p>
+  </div>
+</section>

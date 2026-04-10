@@ -1,0 +1,96 @@
+---
+/**
+ * Process — the four-phase engagement process, shown as a numbered
+ * timeline with patent-drawing-style markers.
+ */
+
+const steps = [
+  {
+    number: 'I',
+    label: 'Disclosure',
+    title: 'Invention & landscape review',
+    description:
+      'We begin with a confidential review of your invention, the competitive landscape, and your commercial objectives. Where needed, we sign your NDA before substantive disclosure.',
+    deliverables: ['NDA signed if requested', 'Landscape snapshot', 'Honest patentability read'],
+  },
+  {
+    number: 'II',
+    label: 'Strategy',
+    title: 'Claim scope & filing plan',
+    description:
+      'We map out the claim scope, the filing vehicle (provisional, utility, design, PCT), and the sequencing. Every strategy is built with the commercial path in mind &mdash; 510(k), fundraising, or acquisition.',
+    deliverables: ['Claim scope memo', 'Filing calendar', 'Budget range'],
+  },
+  {
+    number: 'III',
+    label: 'Prosecution',
+    title: 'Drafting & examination',
+    description:
+      'We draft the application personally, respond to Office Actions, conduct examiner interviews, and shepherd the matter through to allowance &mdash; with direct access to the attorney on every communication.',
+    deliverables: ['Utility / design drafts', 'Office Action responses', 'Examiner interviews'],
+  },
+  {
+    number: 'IV',
+    label: 'Portfolio',
+    title: 'Maintenance, licensing, enforcement',
+    description:
+      'Once the patent is issued, we manage the asset through maintenance, continuation practice, licensing negotiation, and if necessary, enforcement or litigation support.',
+    deliverables: ['Continuations', 'Licensing agreements', 'Enforcement posture'],
+  },
+];
+---
+
+<section class="bg-paper-50 border-y border-navy-900/12">
+  <div class="container-wide py-20 md:py-28">
+    <div class="max-w-3xl mb-16">
+      <p class="eyebrow">
+        <span class="h-px w-10 bg-gold-500"></span>
+        <span>The Engagement Process</span>
+      </p>
+      <h2 class="mt-5">
+        A four-phase process,
+        <span class="italic text-navy-800">run by the attorney on the retainer.</span>
+      </h2>
+      <p class="mt-7 text-[1.0625rem] text-ink-700 leading-[1.75]">
+        Every engagement follows the same discipline &mdash; from the first call through
+        issued claim and beyond. No associate handoffs, no surprise scope changes, no
+        matters lost in a partner's inbox.
+      </p>
+    </div>
+
+    <ol class="grid gap-px bg-navy-900/15 md:grid-cols-2 lg:grid-cols-4 border border-navy-900/15">
+      {
+        steps.map((s) => (
+          <li class="bg-paper-100 p-8 lg:p-10 relative flex flex-col">
+            <span class="absolute top-0 left-0 w-8 h-px bg-gold-500" aria-hidden="true"></span>
+
+            <div class="flex items-baseline gap-4 mb-6">
+              <span class="font-serif text-[2.25rem] text-gold-600 italic leading-none">
+                {s.number}
+              </span>
+              <span class="text-[0.6875rem] font-semibold uppercase tracking-[0.22em] text-gold-700">
+                {s.label}
+              </span>
+            </div>
+
+            <h3 class="font-serif text-[1.1875rem] text-navy-900 leading-tight">
+              {s.title}
+            </h3>
+            <p class="mt-4 text-[0.9375rem] text-ink-600 leading-[1.7] flex-1">
+              {s.description}
+            </p>
+
+            <ul class="mt-6 pt-5 border-t border-navy-900/12 space-y-2 text-[0.75rem] text-ink-600">
+              {s.deliverables.map((d) => (
+                <li class="flex items-start gap-2.5">
+                  <span class="text-gold-600 font-serif leading-none mt-0.5" aria-hidden="true">&bull;</span>
+                  <span class="uppercase tracking-[0.1em]">{d}</span>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
