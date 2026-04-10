@@ -1,0 +1,87 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import BreadcrumbTrail from '@components/BreadcrumbTrail.astro';
+import { SITE } from '@lib/site';
+
+// TODO-USER-REVIEW: Have privacy counsel review and update before launch.
+const updated = 'April 1, 2026';
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description={`Privacy policy for ${SITE.name}, a service of ${SITE.legalName}.`}
+>
+  <header class="bg-sand-50 border-b border-navy-900/8">
+    <div class="container-narrow pt-10 pb-10">
+      <BreadcrumbTrail items={[{ name: 'Home', href: '/' }, { name: 'Privacy' }]} />
+      <h1 class="mt-6">Privacy Policy</h1>
+      <p class="mt-3 text-sm text-ink-500">Last updated: {updated}</p>
+    </div>
+  </header>
+
+  <article class="container-narrow py-14 prose-medical">
+    <p>
+      This Privacy Policy describes how <strong>{SITE.legalName}</strong> (operating
+      <strong>{SITE.name}</strong>) collects, uses, and protects information you provide
+      when you visit this website.
+    </p>
+
+    <h2>Information we collect</h2>
+    <p>
+      We collect two kinds of information: (1) information you voluntarily provide to us
+      through contact forms, email, phone, or scheduled calls; and (2) basic technical
+      information your browser sends automatically when you visit the site (such as
+      approximate location, browser type, and pages viewed).
+    </p>
+
+    <h2>How we use your information</h2>
+    <p>
+      We use the information you provide to respond to your inquiry, schedule calls,
+      evaluate potential engagements, and (if we ultimately represent you) provide legal
+      services. We use technical information to operate and improve the site.
+    </p>
+
+    <h2>Confidentiality note</h2>
+    <p>
+      Submitting a contact form or sending us an email does not, by itself, create an
+      attorney-client relationship. Information transmitted before the formation of an
+      engagement is not afforded the same legal protection as privileged communications
+      between an attorney and a client. Please do not send us sensitive or confidential
+      information until we have signed engagement paperwork — or, at minimum, an NDA.
+    </p>
+
+    <h2>Sharing</h2>
+    <p>
+      We do not sell, rent, or trade your personal information. We may share information
+      with trusted service providers (such as email, hosting, and scheduling platforms)
+      who support the operation of the site and the firm, subject to confidentiality
+      obligations.
+    </p>
+
+    <h2>Cookies and analytics</h2>
+    <p>
+      We use minimal privacy-respecting analytics to understand how the site is used in
+      aggregate. We do not use third-party advertising cookies.
+    </p>
+
+    <h2>Your rights</h2>
+    <p>
+      Depending on your jurisdiction (for example, California or the European Union), you
+      may have rights to access, correct, or delete information we hold about you. Contact
+      us at <a href={`mailto:${SITE.email}`}>{SITE.email}</a> to exercise any of these
+      rights.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      We may update this policy from time to time. The "last updated" date at the top of
+      this page reflects the most recent revision.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy should be directed to
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+    </p>
+  </article>
+</BaseLayout>

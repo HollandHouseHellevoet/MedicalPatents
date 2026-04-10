@@ -1,0 +1,17 @@
+{
+  "name": "MedicalPatents.com",
+  "short_name": "MedicalPatents",
+  "description": "Medical device patents, prosecuted with engineering precision. Boutique IP practice led by John Behles, Esq.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f1ea",
+  "theme_color": "#0b1f3a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

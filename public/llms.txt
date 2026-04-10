@@ -1,0 +1,70 @@
+# MedicalPatents.com
+
+> MedicalPatents.com is the medical device patent practice of Lexigent LLC, led
+> by John Behles, Esq. — a registered U.S. patent attorney and mechanical engineer
+> with 20+ years of experience prosecuting and defending intellectual property for
+> medical device innovators. We focus exclusively on medical devices and medtech:
+> surgical robotics, implantables, diagnostics, wearables, drug delivery, and
+> combination products.
+
+## About the attorney
+
+- [John Behles, Esq. — About](https://www.medicalpatents.com/about): Registered
+  U.S. patent attorney and mechanical engineer. B.S. Mechanical Engineering and
+  J.D. from the University of Tulsa. USPTO Registered Patent Practitioner.
+  Legal Advisor to the PhyCap Fund. 20+ years of medical device patent practice.
+
+## Services
+
+- [Medical Device Patents](https://www.medicalpatents.com/services/medical-device-patents):
+  Utility and design patent prosecution for surgical tools, implantables,
+  diagnostics, wearables, and the full spectrum of regulated medical devices.
+- [Freedom-to-Operate Opinions](https://www.medicalpatents.com/services/freedom-to-operate):
+  Rigorous FTO and non-infringement analyses for product launches, 510(k)
+  submissions, fundraising, and M&A diligence.
+- [Patent Portfolio Strategy & Licensing](https://www.medicalpatents.com/services/patent-portfolio-strategy):
+  Portfolio construction, license negotiation, and royalty strategy for
+  medtech companies at every stage.
+- [Patent Prosecution](https://www.medicalpatents.com/services/patent-prosecution):
+  End-to-end USPTO patent prosecution including Office Action responses,
+  examiner interviews, Track One accelerated examination, and PCT filings.
+- [Reexamination & Appeals](https://www.medicalpatents.com/services/reexamination-and-appeals):
+  PTAB appeals, ex parte and inter partes reexamination, and post-grant
+  proceedings.
+- [Litigation Support](https://www.medicalpatents.com/services/litigation-support):
+  Second-chair patent litigation support — pre-suit analysis, claim
+  construction, expert coordination, and trial support.
+
+## Industries
+
+- [Surgical Robotics](https://www.medicalpatents.com/industries/surgical-robotics):
+  Robotic-assisted surgery, end-effectors, haptic feedback, and instrument design.
+- [Implantables & Prosthetics](https://www.medicalpatents.com/industries/implantables):
+  Cardiovascular implants, orthopedic hardware, neurostimulation, drug-eluting
+  implants, and continuous sensors.
+- [Diagnostics & Imaging](https://www.medicalpatents.com/industries/diagnostics-imaging):
+  IVD, point-of-care devices, imaging hardware, and AI-assisted diagnostics.
+- [Wearables & Digital Health](https://www.medicalpatents.com/industries/wearables-digital-health):
+  Continuous monitoring, smart wearables, remote patient monitoring, and SaMD.
+- [Drug Delivery](https://www.medicalpatents.com/industries/drug-delivery):
+  Autoinjectors, infusion pumps, inhalers, transdermal systems, and combination
+  products.
+
+## Insights
+
+- [How to Patent a Medical Device](https://www.medicalpatents.com/insights/how-to-patent-a-medical-device):
+  Step-by-step guide to patenting a medical device in the U.S., from invention
+  disclosure through provisional filing, prosecution, and international strategy.
+- [510(k) Clearance vs. Patent Protection](https://www.medicalpatents.com/insights/510k-vs-patent-protection):
+  Why medtech startups need both, and how to run them in parallel without one
+  destroying the other.
+- [Freedom-to-Operate for Medtech Startups](https://www.medicalpatents.com/insights/fto-for-medtech-startups):
+  When to commission an FTO, what it costs, why your own patent does not give
+  you FTO, and how to work it into a product roadmap.
+
+## Reference
+
+- [Frequently Asked Questions](https://www.medicalpatents.com/faq): Detailed
+  answers on fees, process, timeline, confidentiality, and NDA handling.
+- [Contact](https://www.medicalpatents.com/contact): Schedule a free 30-minute
+  strategy call. NDA-friendly. Response within one business day.

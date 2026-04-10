@@ -1,0 +1,68 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import BreadcrumbTrail from '@components/BreadcrumbTrail.astro';
+import { SITE } from '@lib/site';
+---
+
+<BaseLayout
+  title="Legal Disclaimer"
+  description={`Legal disclaimer and attorney advertising notice for ${SITE.name}.`}
+>
+  <header class="bg-sand-50 border-b border-navy-900/8">
+    <div class="container-narrow pt-10 pb-10">
+      <BreadcrumbTrail items={[{ name: 'Home', href: '/' }, { name: 'Disclaimer' }]} />
+      <h1 class="mt-6">Legal Disclaimer</h1>
+    </div>
+  </header>
+
+  <article class="container-narrow py-14 prose-medical">
+    <h2>Attorney advertising</h2>
+    <p>
+      The content of this website constitutes <strong>attorney advertising</strong> under
+      the rules of professional conduct of one or more jurisdictions in which
+      <strong>{SITE.legalName}</strong> and its attorneys are licensed to practice. Prior
+      results do not guarantee a similar outcome.
+    </p>
+
+    <h2>Not legal advice</h2>
+    <p>
+      The information on this site is provided for general informational purposes only
+      and should not be construed as legal advice on any specific matter. You should not
+      act or refrain from acting on the basis of any content on this site without seeking
+      advice from a qualified attorney licensed in your jurisdiction.
+    </p>
+
+    <h2>No attorney-client relationship</h2>
+    <p>
+      Using this website, contacting {SITE.legalName}, or sending an unsolicited email
+      through the site does not create an attorney-client relationship. An
+      attorney-client relationship with {SITE.legalName} is formed only upon execution of
+      a written engagement agreement that expressly sets forth the scope of the
+      engagement and the fee arrangement.
+    </p>
+
+    <h2>Confidentiality</h2>
+    <p>
+      Information transmitted to {SITE.legalName} via this website or unsolicited email
+      <strong>before</strong> the formation of an attorney-client relationship may not
+      be protected by attorney-client privilege and may not be kept confidential. Please
+      do not send us confidential or sensitive information until we have either signed
+      an engagement agreement with you or, at minimum, signed a non-disclosure
+      agreement.
+    </p>
+
+    <h2>Jurisdictional limitations</h2>
+    <p>
+      {SITE.legalName} attorneys are licensed to practice law in specific jurisdictions
+      and before the United States Patent and Trademark Office. We do not hold ourselves
+      out as able to advise on the law of jurisdictions in which we are not admitted,
+      except insofar as federal patent law applies nationally.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this disclaimer should be directed to
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+    </p>
+  </article>
+</BaseLayout>

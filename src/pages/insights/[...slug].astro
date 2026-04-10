@@ -1,0 +1,30 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '@layouts/ArticleLayout.astro';
+
+export async function getStaticPaths() {
+  const insights = await getCollection('insights');
+  return insights.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content, remarkPluginFrontmatter } = await render(entry);
+
+const wordCount = (remarkPluginFrontmatter as { wordCount?: number } | undefined)?.wordCount;
+---
+
+<ArticleLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  slug={entry.id}
+  publishedDate={entry.data.publishedDate}
+  updatedDate={entry.data.updatedDate}
+  readingTime={entry.data.readingTime}
+  heroImage={entry.data.heroImage}
+  wordCount={wordCount}
+>
+  <Content />
+</ArticleLayout>

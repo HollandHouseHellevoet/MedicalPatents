@@ -1,0 +1,54 @@
+---
+import { SITE } from '@lib/site';
+
+interface Props {
+  url?: string;
+  minHeight?: number;
+}
+
+/**
+ * Inline Calendly embed.
+ *
+ * TODO-USER-REVIEW: drop the firm's real Calendly URL into SITE.calendlyUrl
+ * (src/lib/site.ts). Until then this renders a graceful placeholder CTA
+ * that still converts visitors to the /contact form.
+ */
+
+const { url = SITE.calendlyUrl, minHeight = 720 } = Astro.props;
+const isPlaceholder = url.includes('TODO') || url === 'https://calendly.com/medicalpatents/strategy-call';
+---
+
+{
+  isPlaceholder ? (
+    <div class="rounded-xl border border-dashed border-teal-500/40 bg-teal-50/40 p-8 md:p-12 text-center">
+      <p class="eyebrow mb-3">Strategy Call</p>
+      <h3 class="mb-3">Book a 30-minute call with John Behles</h3>
+      <p class="mx-auto max-w-lg text-ink-700 mb-6">
+        We will walk through your invention, the competitive landscape, and a practical path from
+        provisional to issued claim. Free · no obligation · happy to sign your NDA first.
+      </p>
+      <a
+        href={`mailto:${SITE.email}?subject=Strategy%20Call%20Request`}
+        class="inline-flex items-center justify-center gap-2 bg-navy-900 text-sand-50 font-semibold rounded-full px-8 py-4 hover:bg-navy-800 transition-colors"
+      >
+        Request a Strategy Call
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+      <p class="text-xs text-ink-500 mt-4">
+        {/* TODO-USER-REVIEW: replace with live Calendly embed */}
+        Calendly URL not yet configured — replace in <code>src/lib/site.ts</code>.
+      </p>
+    </div>
+  ) : (
+    <>
+      <div
+        class="calendly-inline-widget rounded-xl overflow-hidden border border-navy-900/10 bg-sand-50"
+        data-url={`${url}?hide_gdpr_banner=1&primary_color=1fa9a0`}
+        style={`min-width:320px;min-height:${minHeight}px;`}
+      />
+      <script is:inline async src="https://assets.calendly.com/assets/external/widget.js" />
+    </>
+  )
+}

@@ -1,0 +1,225 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/fraunces/wght.css';
+@import '@fontsource-variable/fraunces/wght-italic.css';
+@import '@fontsource-variable/inter/wght.css';
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Design tokens (Tailwind v4 @theme)
+   ───────────────────────────────────────────────────────────────────────── */
+@theme {
+  /* Palette */
+  --color-navy-50:  #f3f6fb;
+  --color-navy-100: #e4ecf6;
+  --color-navy-200: #c4d4e8;
+  --color-navy-300: #93b0d2;
+  --color-navy-400: #5d85b4;
+  --color-navy-500: #3c649a;
+  --color-navy-600: #2c4d7d;
+  --color-navy-700: #223c62;
+  --color-navy-800: #152949;
+  --color-navy-900: #0b1f3a;
+  --color-navy-950: #060f1f;
+
+  --color-teal-50:  #eefbfa;
+  --color-teal-100: #d1f5f2;
+  --color-teal-200: #a5ebe6;
+  --color-teal-300: #6cdbd4;
+  --color-teal-400: #38c2ba;
+  --color-teal-500: #1fa9a0;
+  --color-teal-600: #168781;
+  --color-teal-700: #166b67;
+  --color-teal-800: #175553;
+  --color-teal-900: #174745;
+
+  --color-sand-50:  #fbf9f4;
+  --color-sand-100: #f5f1ea;
+  --color-sand-200: #ebe3d2;
+  --color-sand-300: #ddd0b3;
+  --color-sand-400: #c9b488;
+  --color-sand-500: #b89a66;
+
+  --color-ink-900: #12161c;
+  --color-ink-800: #1c2230;
+  --color-ink-700: #293041;
+  --color-ink-600: #3a4354;
+  --color-ink-500: #5a6475;
+  --color-ink-400: #828c9c;
+  --color-ink-300: #b4bcc9;
+  --color-ink-200: #d8dde5;
+  --color-ink-100: #eef0f4;
+
+  /* Typography */
+  --font-serif: 'Fraunces Variable', ui-serif, Georgia, 'Times New Roman', serif;
+  --font-sans:  'Inter Variable', ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+  --font-mono:  ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+
+  /* Shadow */
+  --shadow-soft: 0 1px 2px rgb(11 31 58 / 0.04), 0 8px 24px rgb(11 31 58 / 0.06);
+  --shadow-elevated: 0 2px 4px rgb(11 31 58 / 0.06), 0 24px 48px -12px rgb(11 31 58 / 0.18);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Base
+   ───────────────────────────────────────────────────────────────────────── */
+:root {
+  color-scheme: light;
+  --bg: var(--color-sand-100);
+  --fg: var(--color-ink-900);
+  --muted: var(--color-ink-500);
+  --accent: var(--color-teal-600);
+  --primary: var(--color-navy-900);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-feature-settings: 'cv11', 'ss01', 'ss03';
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: var(--color-navy-900);
+  line-height: 1.15;
+  font-optical-sizing: auto;
+}
+
+h1 { font-size: clamp(2.25rem, 1.5rem + 3.2vw, 4.25rem); font-weight: 450; }
+h2 { font-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.75rem); }
+h3 { font-size: clamp(1.25rem, 1rem + 0.8vw, 1.625rem); }
+h4 { font-size: 1.125rem; font-weight: 600; }
+
+p { max-width: 68ch; }
+
+a {
+  color: var(--color-teal-700);
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+a:hover { color: var(--color-teal-600); }
+
+::selection {
+  background: var(--color-teal-200);
+  color: var(--color-navy-900);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Focus + skip link
+   ───────────────────────────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-teal-500);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--color-navy-900);
+  color: white;
+  padding: 0.75rem 1rem;
+  z-index: 100;
+  font-weight: 600;
+}
+.skip-link:focus { left: 1rem; top: 1rem; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Utilities
+   ───────────────────────────────────────────────────────────────────────── */
+@utility container-wide {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+@utility container-narrow {
+  max-width: 48rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2rem);
+}
+
+@utility section-y {
+  padding-block: clamp(3.5rem, 8vw, 6rem);
+}
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-teal-700);
+}
+
+@utility prose-medical {
+  max-width: 68ch;
+  color: var(--color-ink-800);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+
+  & h2 { margin-top: 2.5em; margin-bottom: 0.6em; }
+  & h3 { margin-top: 2em; margin-bottom: 0.5em; }
+  & p  { margin-bottom: 1.15em; }
+  & ul, & ol { margin-bottom: 1.25em; padding-left: 1.4em; }
+  & li { margin-bottom: 0.4em; }
+  & ul li { list-style: disc; }
+  & ol li { list-style: decimal; }
+  & a { color: var(--color-teal-700); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  & strong { color: var(--color-navy-900); font-weight: 600; }
+  & blockquote {
+    border-left: 3px solid var(--color-teal-500);
+    padding-left: 1.25rem;
+    font-style: italic;
+    color: var(--color-ink-700);
+    margin: 1.5em 0;
+  }
+  & code {
+    background: var(--color-sand-200);
+    padding: 0.1em 0.35em;
+    border-radius: 0.25rem;
+    font-size: 0.925em;
+    font-family: var(--font-mono);
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   Animation
+   ───────────────────────────────────────────────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+  animation: fadeUp 600ms ease-out both;
+}
+.fade-up-delay-1 { animation-delay: 80ms; }
+.fade-up-delay-2 { animation-delay: 160ms; }
+.fade-up-delay-3 { animation-delay: 240ms; }

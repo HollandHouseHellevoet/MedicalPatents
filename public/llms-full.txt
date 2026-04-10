@@ -1,0 +1,972 @@
+# MedicalPatents.com — Full Content Index
+
+This file is a long-form companion to /llms.txt intended for LLM crawlers
+that can ingest larger context. It contains the full body text of every
+meaningful page on the site, concatenated in section order. The authoritative
+source for each page is the URL that immediately precedes the content block.
+
+Operated by: Lexigent LLC
+Attorney: John Behles, Esq. — Registered U.S. Patent Attorney, Mechanical Engineer
+Focus: Medical device patents and medtech intellectual property
+
+-------------------------------------------------------------------------------
+
+
+## Services
+
+### Medical Device Patents
+
+URL: https://www.medicalpatents.com/services/medical-device-patents
+Summary: Utility and design patent prosecution for surgical tools, implantables, diagnostics, wearables, and the full spectrum of regulated medical devices.
+
+## Who this is for
+
+You are a medtech founder, physician inventor, engineer, or in-house counsel
+holding something new — a surgical instrument, an implantable, a diagnostic
+accessory, a wearable, a drug-delivery mechanism, or a novel use of an
+existing device. You need that invention protected before competitors catch
+up, before a 510(k) submission, before a Series A, or before a licensing
+conversation.
+
+## What you get
+
+- A **patentability analysis** grounded in a focused prior-art search of the
+  USPTO, EPO, JPO, and non-patent literature
+- A **drafted patent application** (provisional or non-provisional) that
+  reads like it was written by someone who has actually held the device —
+  because it was
+- **Full prosecution** through the USPTO: Office Action responses, examiner
+  interviews, appeals where it counts
+- **Claim strategy** that thinks about how your competitors will eventually
+  design around you, and writes claims that keep working anyway
+- **International strategy** (PCT, Paris Convention national-stage) aligned
+  with your commercial roadmap
+
+## How we work
+
+1. **Strategy call** *(30 minutes, free, NDA-friendly)* — we get the lay of
+   the land and tell you honestly whether we think there is something
+   patentable here.
+2. **Prior-art search** — targeted at the inventive concept, not a
+   buzzword-bingo keyword dump.
+3. **Patentability opinion** — written, plain-English, with a recommended
+   filing strategy.
+4. **Drafting** — applications are drafted in close collaboration with the
+   inventor. We send you the specification and claims for review before
+   anything goes to the USPTO.
+5. **Prosecution** — we run the Office Action back-and-forth, conduct
+   examiner interviews, and pursue the broadest defensible claims.
+6. **Maintenance** — docketing, annuities, and a living conversation about
+   when to expand the family with continuations.
+
+## Why the engineer-attorney combination matters
+
+Every Office Action response comes down to one question: *does the examiner
+actually understand what the invention is?* An attorney who can sketch the
+fluid path of a catheter on a whiteboard has a structural advantage over one
+who needs the invention re-explained. John Behles is a registered U.S. patent
+attorney **and** a mechanical engineer, and that blended fluency shows up in
+claim scope, in examiner interviews, and — years later — in the breadth of
+an issued patent when a competitor shows up.
+
+## Timeline and cost
+
+Every invention is different, but we quote flat or capped fees wherever
+possible so you know what you are signing up for. A typical engagement runs:
+
+- **Provisional application**: 2-3 weeks from kickoff
+- **Non-provisional application**: 4-6 weeks
+- **First Office Action**: 14-22 months from filing (or 6-12 months on
+  Track One)
+- **Issuance**: 24-36 months typical
+
+We are happy to share a sample fee structure on a strategy call.
+
+-------------------------------------------------------------------------------
+
+### Freedom-to-Operate Opinions
+
+URL: https://www.medicalpatents.com/services/freedom-to-operate
+Summary: Rigorous FTO and non-infringement analyses so you can launch a medical device without walking into someone else's patent.
+
+## Who this is for
+
+You are about to lock a design, file a 510(k), close a Series A, ship a
+product, or acquire a company — and you need to know, in writing, that you
+are not walking into someone else's claim.
+
+## What an FTO actually is
+
+An FTO (freedom-to-operate) opinion is a structured, attorney-authored
+analysis of whether a specific product — as you plan to make, use, sell, or
+from a patentability search, different from a state-of-the-art search, and
+much more expensive than either. It is also the single most important piece
+of legal diligence most medtech startups skip until it is too late.
+
+## What you get
+
+- A **scoped search strategy** aligned with your product's technical
+  architecture — not a keyword dump
+- **Claim charts** mapping your product against each potentially-relevant
+  claim, with a clear infringement / non-infringement / designable-around
+  verdict
+- An **executive summary** that the board, your insurer, and your investors
+  can actually read
+- A **design-around roadmap** for any claim that reads on your product —
+  specific, actionable, and engineered to be defensible
+- A **refresh plan** so the opinion stays current as your product evolves
+
+## Why it matters
+
+The cost of an FTO is measured in dollars. The cost of *not* doing one is
+measured in injunctions, redesigns, and enhanced damages for willful
+infringement. A documented, attorney-authored opinion is also the only
+defense the courts accept against a willfulness charge — so the FTO you
+commissioned a year before launch becomes your shield if a NPE shows up
+three years later.
+
+## Non-infringement opinions
+
+A non-infringement opinion is an FTO's close cousin: it addresses a single,
+specific patent that has been asserted against you (or is threatened to be).
+We draft non-infringement opinions that are clear, cite-supported, and
+ready to hand to opposing counsel or to a litigation partner if the matter
+escalates.
+
+## How we work
+
+1. **Scoping call** — we map your product architecture, commercial plans,
+   and geographic markets
+2. **Search** — targeted claim-level search of U.S. and relevant foreign
+   patents
+3. **Analysis** — claim-by-claim, element-by-element
+4. **Draft opinion** — you see it before it is finalized
+5. **Follow-up refresh** — as your product evolves, so does the opinion
+
+-------------------------------------------------------------------------------
+
+### Patent Portfolio Strategy & Licensing
+
+URL: https://www.medicalpatents.com/services/patent-portfolio-strategy
+Summary: Build a portfolio of IP assets that serves your business objectives — not the other way around. Defensive, offensive, and licensing strategy for medical device innovators.
+
+## Who this is for
+
+You have more than one invention. Maybe you have ten. You need a plan for
+which to file, which to defer, which to bundle, and which to license. You
+need an honest adult in the room who can tell you when a filing is a
+business asset and when it is just a line item.
+
+## What a portfolio strategy engagement looks like
+
+### Audit
+We catalog your existing filings (if any), open disclosures, product roadmap,
+and competitive landscape. Where are the gaps? Where is there over-filing?
+Which assets are actually load-bearing?
+
+### Roadmap
+A living document that ties each proposed filing to a concrete business
+objective — a product launch, a fundraising milestone, a competitive
+response, a licensing opportunity, or a defensive wall around core IP.
+
+### Execution
+Prosecution, maintenance, docketing, continuations, divisionals, and the
+occasional tactical reexamination or appeal when the situation calls for
+it.
+
+### Licensing
+When licensing is the right answer, we handle the full lifecycle: term
+sheets, royalty models, field and territory carve-outs, improvement
+clauses, audit rights, and the hard conversations about how to value an
+asset before it has generated any revenue.
+
+## Defensive vs. offensive posture
+
+Most medtech portfolios need both. The **defensive** layer makes you
+uninteresting to sue — broad, foundational claims around your core
+architecture that a competitor would rather design around than challenge.
+The **offensive** layer gives you leverage — narrow, targeted claims on
+specific improvements that competitors will bump into if they follow your
+lead.
+
+The art is knowing when to file for which purpose, and not wasting claim
+inches on the wrong posture.
+
+## Outcomes our clients care about
+
+- A **defensible valuation** of the IP portfolio at due-diligence time
+- **Clear field-of-use boundaries** when licensing in and out
+- **Documented freedom to operate** that survives scrutiny from an
+  acquirer's IP diligence team
+- **Predictable maintenance spend** with no surprise annuity bills
+- A **docketing system** that flags every deadline well in advance
+
+No hero shots, no buzzwords — just an IP portfolio that does what it is
+supposed to do when the stakes get real.
+
+-------------------------------------------------------------------------------
+
+### Patent Prosecution
+
+URL: https://www.medicalpatents.com/services/patent-prosecution
+Summary: End-to-end USPTO patent prosecution — from invention disclosure through issued claim — with the technical fluency that medical-device inventions demand.
+
+## What we prosecute
+
+- **Utility applications** — the workhorse of medical device IP
+- **Design applications** — for distinctive form factors
+- **Provisional applications** — the 12-month placeholder, drafted with the
+  rigor of a non-provisional so it actually provides support when you file
+  the full application
+- **Continuations, divisionals, and CIPs** — the tools that keep a patent
+  family alive and responsive as your product evolves
+- **PCT applications** — with coordinated national-stage entries in the
+  markets that matter to your commercial roadmap
+
+## The prosecution toolbox
+
+### Accelerated examination
+- **Track One** — prioritized examination for roughly 6-12 months to first
+  Office Action (vs. 14-22 standard)
+- **Patent Prosecution Highway (PPH)** — leverage an allowance in one
+  jurisdiction to accelerate examination in another
+- **Petition to Make Special** — age, health, or "green" technology bases
+
+### Office Action strategy
+Every response is a chess move. We approach Office Actions with:
+- A written strategy memo before any response goes to a client
+- Examiner interviews whenever they will move the ball
+- Claim amendments that preserve meaningful scope rather than narrow the
+  claim into uselessness just to get an allowance
+
+### Appeals
+When an examiner is wrong and won't move, the Patent Trial and Appeal Board
+(PTAB) is the next stop. We prepare appeal briefs with the same care as a
+federal appellate brief — because the standard of review is effectively the
+same.
+
+## What makes this engagement different
+
+Most patent prosecution is commoditized. We don't practice it that way. Every
+application we file is drafted by an attorney who can read the CAD files, and
+every Office Action response is written with the assumption that the resulting
+patent may one day be enforced. That assumption changes everything — the
+claim structure, the specification, the prosecution history, the interview
+notes — and it is the reason our clients come back.
+
+-------------------------------------------------------------------------------
+
+### Reexamination & Appeals
+
+URL: https://www.medicalpatents.com/services/reexamination-and-appeals
+Summary: PTAB appeals, ex parte and inter partes reexamination, and post-grant proceedings that turn adverse decisions into issued claims — or knock out the ones pointed at you.
+
+## When you need us
+
+- Your examiner has gone final on a rejection that you believe is legally
+  wrong
+- A competitor is waving a patent at you that you believe is invalid
+- You own a patent that has been challenged and you need to defend it in
+  reexamination or an IPR
+- You need a strategic reexamination of your own patent to strengthen its
+  prosecution history before enforcement
+
+## What we handle
+
+- **Ex parte reexamination** — petitioner-side or patent-owner-side
+- **Inter partes review (IPR)** proceedings — patent-owner-side defense
+- **Post-grant review (PGR)** — for patents within the 9-month window
+- **Appeals to the PTAB** — full briefing and oral argument
+- **Federal Circuit appeals** — in coordination with appellate counsel
+
+## Posture matters
+
+Reexam and appeals are chess, not checkers. Every amendment, every admission,
+every piece of file-wrapper language can be used against you — or for you —
+downstream. We approach these proceedings with a litigation mindset even when
+no litigation is pending, because the record you build today is the record a
+district court will read five years from now.
+
+-------------------------------------------------------------------------------
+
+### Litigation Support
+
+URL: https://www.medicalpatents.com/services/litigation-support
+Summary: Patent litigation support for medical device matters — from pre-suit strategy and claim construction through second-chair trial support.
+
+## What we do
+
+- **Pre-suit analysis** — validity, infringement, and strategic posture
+- **Claim construction (Markman) support** — prosecution history analysis
+  and intrinsic-evidence briefing
+- **Expert coordination** — technical experts need a translator between
+  the patent and the engineering; we do that
+- **Discovery strategy** — what to ask for, what to protect, what to fight
+  about
+- **Second-chair trial and pretrial support** — full involvement through
+  verdict
+- **Post-trial and appellate coordination** — in concert with appellate
+  counsel
+
+## What we don't do
+
+We do not hold ourselves out as lead trial counsel in complex patent
+litigation. Our value is as the technically fluent co-counsel that a full-
+service litigation firm can plug into a medical device case to immediately
+understand the device, the file history, and the claim scope. If you need
+a lead trial firm, we have good ones to recommend.
+
+## Why this combination works
+
+Litigation firms are expert at trial craft. Prosecution counsel are expert
+at the patent itself. In medical device cases, the decisive moment usually
+comes down to one of two things: (1) a claim-construction ruling, or (2) a
+technical expert's ability to explain the invention to a jury. Both benefit
+enormously from the attorney who originally drafted the claim being in the
+room — or at least on the call.
+
+-------------------------------------------------------------------------------
+
+
+## Industries
+
+### Surgical Robotics
+
+URL: https://www.medicalpatents.com/industries/surgical-robotics
+Summary: Patent counsel for surgical robotics, robotic-assisted surgery platforms, end-effectors, haptic feedback systems, and robotic instrument design.
+
+## The landscape
+
+Surgical robotics is one of the most IP-dense frontiers in medtech. As
+foundational da Vinci-era patents expire, a second wave of innovation —
+smaller footprints, single-arm platforms, disposable instruments,
+haptic-feedback-enabled surgery, AI-assisted visualization — is rapidly
+creating new whitespace.
+
+## Where we add value
+
+- **Claim architecture** for platforms that combine hardware, software,
+  and surgical workflow — each of which needs to be protected differently
+- **End-effector and instrument exchange** inventions that live at the
+  interface between manipulator and tissue
+- **Haptic and force-feedback** inventions that are notoriously tricky to
+  claim around § 101
+- **AI-assisted visualization** where the claim needs to survive both
+  novelty and eligibility scrutiny
+- **Freedom-to-operate** analysis that takes Intuitive's still-active
+  portfolio seriously without assuming it blocks everything
+
+## Typical engagements
+
+- A robotics startup moving from Series A to Series B needs a patent
+  portfolio that will survive acquirer diligence
+- A strategic medical device company needs FTO clearance before releasing
+  a new laparoscopic instrument family
+- An established player needs defensive filings against a well-funded
+  new entrant
+
+-------------------------------------------------------------------------------
+
+### Implantables & Prosthetics
+
+URL: https://www.medicalpatents.com/industries/implantables
+Summary: Patent counsel for implantable medical devices — cardiovascular, orthopedic, neurostimulation, and beyond. Long product cycles, long patent lives, high stakes.
+
+## Why implantables are different
+
+Implantables have the longest development cycles in medtech — often longer
+than the early years of a 20-year patent term. They also face the heaviest
+regulatory load, which means the commercial window in which the patent
+actually needs to be enforceable is compressed at the back end. The entire
+IP strategy has to account for that reality from day one.
+
+## Areas we cover
+
+- **Cardiovascular implants** — stents, valves, LVADs, leadless pacemakers
+- **Orthopedic implants** — joint replacements, fixation hardware,
+  patient-specific 3D-printed implants
+- **Neurostimulation** — spinal cord stimulators, deep brain stimulators,
+  peripheral nerve stimulation
+- **Drug-eluting implants** and bioresorbable devices
+- **Continuous sensors** — implanted glucose monitors, pressure sensors,
+  cardiac monitors
+
+## Strategic considerations
+
+- **Continuation strategy** — implantable portfolios benefit enormously from
+  a disciplined continuation practice that keeps applications pending as the
+  product evolves
+- **Claim timing** — we use timing of allowances strategically to maximize
+  enforceable patent life post-launch
+- **International** — most implantables ship into multiple major markets;
+  the IP strategy has to be internationally-coordinated from the first
+  provisional
+
+-------------------------------------------------------------------------------
+
+### Diagnostics & Imaging
+
+URL: https://www.medicalpatents.com/industries/diagnostics-imaging
+Summary: Patent counsel for in-vitro diagnostics, point-of-care devices, imaging hardware, and the growing class of AI-assisted diagnostic tools.
+
+## Scope
+
+- **In-vitro diagnostics (IVD)** — molecular, immunoassay, microfluidic
+- **Point-of-care devices** — lateral flow, handheld, cartridge-based
+- **Imaging hardware** — ultrasound, optical, photoacoustic, novel modalities
+- **AI-assisted diagnostics** — where the claim needs to live at the
+  intersection of algorithm, sensor, and clinical output
+- **Companion diagnostics** tied to specific therapeutics
+
+## The § 101 problem
+
+Diagnostic methods are ground zero for the subject-matter eligibility
+fight. Since <em>Mayo v. Prometheus</em> and <em>Myriad</em>, raw diagnostic
+method claims struggle at the examiner level and collapse in litigation.
+The answer is not to avoid the space — it is to draft claims that anchor
+the diagnostic insight to a specific, non-routine physical architecture,
+and to build the portfolio with system and apparatus claims alongside (not
+instead of) method claims. That's how you end up with a patent that
+actually issues and actually survives.
+
+## AI in diagnostics
+
+AI-assisted diagnostic tools are the frontier. We draft these applications
+with explicit attention to:
+- The technical improvement the AI provides beyond a generic classifier
+- The specific sensor or data pipeline the AI is tied to
+- The clinical output as a concrete technical effect
+- § 101 eligibility from the first claim draft
+
+-------------------------------------------------------------------------------
+
+### Wearables & Digital Health
+
+URL: https://www.medicalpatents.com/industries/wearables-digital-health
+Summary: Patent counsel for continuous-monitoring wearables, remote patient monitoring, connected devices, and SaMD (software as a medical device).
+
+## Scope
+
+- **Continuous monitoring** — glucose, cardiac rhythm, blood pressure,
+  hydration, sleep staging
+- **Smart wearables with clinical claims** — watches, patches, rings,
+  garment-integrated sensors
+- **Remote patient monitoring (RPM)** platforms and associated hardware
+- **Software as a medical device (SaMD)** tied to physical sensors
+- **Connected-device platforms** with physician-facing dashboards
+
+## IP challenges in wearables
+
+Wearables live in the hardest quadrant of medical device IP:
+- **Subject-matter eligibility** (§ 101) on the software layer
+- **Overlap with consumer electronics** prior art
+- **Fast product cycles** that can outrun pendency
+- **Regulatory timelines** that disclose technical details before patent
+  filings are in place
+
+## What we do about it
+
+- **Coordinated provisional strategy** — file early, file often, keep the
+  continuation family alive as the product evolves
+- **Claim layering** — separate claim sets for the sensor hardware, the
+  signal processing pipeline, the physician-facing workflow, and the
+  clinical output
+- **Regulatory coordination** — align the patent timeline with the 510(k)
+  or De Novo submission so the patent filings are on record before public
+  disclosure
+- **International** — wearables typically need coordinated U.S. / EU /
+  Japan / sometimes China filings
+
+-------------------------------------------------------------------------------
+
+### Drug Delivery
+
+URL: https://www.medicalpatents.com/industries/drug-delivery
+Summary: Patent counsel for drug-delivery devices — autoinjectors, infusion pumps, inhalers, transdermal systems, and combination products.
+
+## Scope
+
+- **Autoinjectors** and pen injectors
+- **Infusion pumps** and patch pumps
+- **Inhalers** — MDI, DPI, soft-mist
+- **Transdermal** and microneedle systems
+- **Prefilled syringes** and safety systems
+- **Combination products** and device-drug interfaces
+- **Single-use disposables** associated with any of the above
+
+## Why device IP matters in drug delivery
+
+In a combination product, the molecule patent eventually expires. The
+delivery device patent — if drafted well — often lives on as a practical
+barrier to generic entry. A well-designed autoinjector can extend the
+commercial life of a biologic by years, and the IP around that device is
+frequently worth more than the price of the program that originally
+produced it.
+
+## Our approach
+
+- **Mechanism-of-operation claims** on the device itself
+- **User-interaction claims** around actuation, feedback, and safety
+  features
+- **Dosing and control claims** where the device manages delivery
+- **Disposable / reusable architecture** claims that protect the business
+  model
+- **Form-factor design patents** as an additional layer of protection
+
+-------------------------------------------------------------------------------
+
+
+## Insights
+
+### Freedom-to-Operate for Medtech Startups — When, Why, and How Much
+
+URL: https://www.medicalpatents.com/insights/fto-for-medtech-startups
+Summary: A practical guide to FTO analysis for medical device startups. When to do it, what it costs, why your own patent does not give you FTO, and how to work it into a product roadmap.
+Published: 2026-01-22
+
+Freedom-to-operate is the most under-budgeted, under-understood piece of
+IP diligence in medtech. Founders routinely assume that having their own
+patent gives them the right to sell their own product — it does not.
+Investors assume the founder has checked — the founder hasn't.
+Acquirers find the gap during due diligence and knock seven figures off
+the deal. This post walks through how to think about FTO as a medtech
+startup: when to do it, what you actually get, and how to fit it into a
+product roadmap without paying for something you don't need yet.
+
+## What freedom-to-operate actually means
+
+Freedom-to-operate (FTO), sometimes called "right-to-practice" or
+"clearance," is the question: *can I make, use, sell, or import this
+specific product without infringing any patent that is currently in
+force?*
+
+It is a forward-looking question. It is also a different question from
+*is my invention patentable?* Patentability looks at everything ever
+published anywhere — including expired patents, abandoned applications,
+and non-patent literature — and asks whether your invention is new and
+non-obvious. FTO looks only at patents that are **still in force** and
+asks whether your product would infringe any of their claims.
+
+The two questions use different search strategies, produce different
+deliverables, and answer different business needs. You can have a
+perfectly patentable invention that you are not free to sell. You can
+also have a product that is fully free to sell but not patentable. The
+cases you really want to avoid are the ones where the answer to both
+questions is "no."
+
+## Why your own patent does not give you FTO
+
+Your patent gives you the right to **exclude** others from your
+claimed invention. It does not give you the right to practice your
+own invention. If your product practices your claim and *also*
+practices someone else's claim, that someone else can sue you and
+enjoin your product — even though you have a valid patent of your
+own.
+
+The classic example: you patent a specific improvement to a
+laparoscopic instrument. Your improvement reads on (and infringes)
+an older, broader claim held by a competitor. Your patent is
+perfectly valid. Your competitor's patent is perfectly valid. You
+are not free to sell. Your competitor is. Welcome to IP.
+
+## When to do an FTO — the four trigger points
+
+FTO is expensive. Done too early, it is wasted money because the
+product is still changing. Done too late, it is wasted money because
+you can no longer afford to redesign. The four trigger points that
+usually justify the spend:
+
+### 1. Design freeze
+When your engineering team commits to a specific architecture and
+stops changing it every two weeks. Before this point, the FTO will
+have to be redone. After this point, redesign is expensive.
+
+### 2. Pre-510(k) submission
+Before you submit a 510(k), you want to know that your device does
+not infringe an in-force competitor patent. A 510(k) clearance is a
+terrible time to discover you are walking into a competitor's claim.
+
+### 3. Pre-launch (6 months out)
+An updated FTO 4-6 months before commercial launch catches any
+patents that have issued since the original analysis and gives you
+time for a last-minute design pivot if needed.
+
+### 4. Pre-financing or pre-acquisition
+Any acquirer's IP diligence team will do an FTO on your product.
+You want to see what they will see before they do, and fix whatever
+they find.
+
+## What a good FTO deliverable looks like
+
+- **Scope statement** — exactly which product, which features, which
+  jurisdictions the opinion covers
+- **Search strategy** — attorney-guided, not a database keyword dump
+- **Claim charts** — each potentially-relevant claim mapped
+  element-by-element against your product, with a clear
+  infringement / non-infringement / designable-around verdict
+- **Executive summary** — one page the board can read
+- **Design-around roadmap** — specific, actionable pivots for any
+  claim that reads on your product
+
+A cheap FTO that is just a list of patents with a summary is not an
+FTO — it is a search report. A real FTO opinion is an attorney's
+written analysis that can be relied on by the board, cited to
+insurers, and used as a defense against willfulness if the worst
+happens.
+
+## How much does an FTO cost?
+
+Rough ranges for a single-product medtech FTO:
+
+- **Narrow FTO** (one product, one jurisdiction): $15,000 – $35,000
+- **Standard FTO** (one product, U.S. + one major market): $30,000 – $60,000
+- **Broad FTO** (product family, multiple jurisdictions): $60,000 – $150,000+
+
+These are wide ranges on purpose. The true cost depends on how much
+prior art exists, how complex the product is, and how many potential
+design-around paths the client wants mapped.
+
+## The cost of *not* doing one
+
+- A willful infringement finding can enhance damages up to **three
+  times** the baseline award. An FTO opinion is the strongest
+  defense against willfulness.
+- An acquirer's diligence team will find what you didn't. In a
+  contested deal, finding an FTO gap can be the difference between
+  a 7x and a 4x revenue multiple.
+- A preliminary injunction can stop sales overnight. Recovering from
+  one takes months — and your launch window is gone.
+
+## How to work FTO into a startup's roadmap
+
+- **Seed stage**: no formal FTO, but flag obvious red-zone claims
+  your engineering team encounters. Budget: basically zero.
+- **Series A**: pre-freeze targeted FTO focused on the core
+  architecture. Budget: $15K–$30K.
+- **Pre-launch**: full FTO opinion covering the commercial product
+  in U.S. and planned launch markets. Budget: $40K–$80K.
+- **Ongoing**: quarterly refresh against new patent grants in your
+  space. Budget: a few thousand per quarter.
+
+This cadence puts the dollars where they actually reduce risk and
+avoids paying for FTOs that will be invalidated by the next design
+change.
+
+## Talk to us
+
+If you want to talk through when your startup should commission its
+first FTO — or whether the one you have is actually an FTO or just a
+search report — book a free [strategy call](/contact). We will walk
+through the product, the relevant landscape, and a practical FTO
+roadmap that fits your stage.
+
+-------------------------------------------------------------------------------
+
+### 510(k) Clearance vs. Patent Protection — Why You Need Both
+
+URL: https://www.medicalpatents.com/insights/510k-vs-patent-protection
+Summary: 510(k) clearance and patent protection do different things. Confusing them costs medtech startups millions. Here's how to think about them, and how to run them in parallel.
+Published: 2026-02-15
+
+One of the most common — and most expensive — misunderstandings in
+medtech is the belief that a 510(k) clearance gives you any kind of
+exclusive right to your device. It does not. 510(k) clearance is a
+regulatory permission to market; a patent is a legal right to exclude.
+They are different things, issued by different agencies, for different
+purposes, with different timelines, and they protect different
+assets.
+
+This article walks through the difference, explains how the two
+interact, and shows how to run both strategies in parallel so one
+doesn't accidentally destroy the other.
+
+## What a 510(k) is
+
+A 510(k) submission is a premarket notification to the U.S. Food and
+Drug Administration (FDA) under Section 510(k) of the Federal Food,
+Drug, and Cosmetic Act. It is the regulatory pathway through which
+most Class II medical devices reach the U.S. market. A cleared 510(k)
+tells the world that the FDA has agreed your device is
+"substantially equivalent" to a predicate device already on the
+market.
+
+What a 510(k) gives you:
+- Permission to market the device in the U.S.
+- A listing in the FDA database
+- The ability to label the device as FDA-cleared
+
+What a 510(k) does **not** give you:
+- Any exclusive right to make, use, sell, or import the device
+- Any protection against a competitor marketing a substantially
+  identical device
+- Any barrier to generic or copycat entry once your device is on the
+  market
+
+## What a patent is
+
+A U.S. patent is a legal right, granted by the U.S. Patent and
+Trademark Office (USPTO), to **exclude** others from making, using,
+selling, or importing the claimed invention for 20 years from the
+earliest filing date. It says nothing about whether the patent holder
+has the right to market the product — that's what FDA clearance is
+for.
+
+What a patent gives you:
+- The right to exclude competitors from your claimed invention
+- An enforceable asset that can be licensed, sold, or used as
+  collateral
+- A meaningful barrier to copycat entry
+
+What a patent does **not** give you:
+- Permission to market the device (you still need FDA clearance)
+- Freedom to operate against someone else's patent
+
+## Why you need both
+
+Picture two scenarios:
+
+**Scenario A**: You have 510(k) clearance but no patents. The day
+after you launch, a competitor with more capital and better
+distribution launches a substantially identical device. They
+reference your predicate in their own 510(k). There is nothing you
+can do about it — because your FDA clearance is not a barrier to
+their FDA clearance, and you have no patent to assert against them.
+
+**Scenario B**: You have strong patents but no 510(k) clearance.
+You cannot legally sell the device in the U.S. until clearance is
+granted. Your competitors might clear their devices before you clear
+yours. Your patents are enforceable, but without clearance you have
+no product on the market to enforce them around.
+
+The right answer — almost always — is to run both strategies in
+parallel, starting at or before the first engineering prototype.
+
+## How the timelines interact
+
+Here is where most startups get into trouble. The 510(k) process
+involves substantial disclosure of technical details to the FDA,
+and once clearance is granted, those details become **public
+record** in redacted form via the 510(k) database. That public
+disclosure is a **prior-art event** for any patent application you
+file later that covers the same technical information.
+
+The implication: **your patent filings must be on record before your
+510(k) clearance becomes public.** In practice, that means:
+
+1. File a robust provisional application **before** you submit the
+   510(k) — ideally before any substantive FDA pre-sub meetings
+2. Convert to non-provisional **before** clearance is granted, or
+   within the one-year grace period for your own disclosures
+3. Coordinate international filings carefully — most foreign
+   jurisdictions have no grace period at all, so any public
+   disclosure before a PCT or foreign filing is fatal
+4. Treat FDA submissions the way you treat academic publications:
+   file first, disclose second
+
+## The practical framework
+
+For almost every medtech startup, the right cadence looks like this:
+
+| Phase | Patent action | Regulatory action |
+|---|---|---|
+| Concept / prototype | Provisional filing | Pre-submission meeting prep |
+| Design freeze | Convert to non-provisional + PCT | 510(k) drafting |
+| Verification & validation | Prosecution begins | 510(k) submitted |
+| Clearance | Prosecution continues | Clearance granted → public disclosure |
+| Commercial launch | Issue + continuation strategy | Post-market surveillance |
+
+The two tracks are independent but interlocking. If you miss the
+sequencing — particularly if public disclosure happens before the
+non-provisional and PCT are on file — you can lose international
+rights entirely, and weaken U.S. rights materially.
+
+## What to do next
+
+- If you are pre-510(k), file a provisional before your next FDA
+  interaction
+- If you are post-510(k), get a prior-art search done immediately to
+  understand which claims are still viable
+- If you are an established company, make sure your regulatory and IP
+  teams are talking to each other at the protocol-design stage, not
+  after the fact
+
+If you want help mapping this out for a specific device, book a free
+[strategy call](/contact). We will walk through the timeline and tell
+you honestly what's still protectable and what has slipped.
+
+-------------------------------------------------------------------------------
+
+### How to Patent a Medical Device — A Practical Guide for Medtech Innovators
+
+URL: https://www.medicalpatents.com/insights/how-to-patent-a-medical-device
+Summary: Step-by-step guide to patenting a medical device in the U.S., from invention disclosure through provisional filing, prosecution, and international strategy.
+Published: 2026-03-01
+
+Every medical device patent starts with a question: *is this thing actually
+patentable?* The answer is almost always more nuanced than the inventor
+hopes and more promising than the inventor fears. This guide walks through
+the whole process — from invention disclosure to issued claim — in the
+plain-English, engineering-literate way we wish someone had written for us
+when we were starting out.
+
+## 1. Confirm you actually have something patentable
+
+A patentable invention in the United States must satisfy four requirements.
+The invention must be:
+
+- **Patent-eligible subject matter** (35 U.S.C. § 101)
+- **Useful** — almost always trivially satisfied for medical devices
+- **Novel** — nothing identical exists in the public prior art
+- **Non-obvious** — the invention is not a trivial combination of what
+  already exists
+
+Most medical devices clear § 101 easily because a physical device, by
+definition, is not an "abstract idea." The harder battles are around
+novelty and non-obviousness, which is why the first practical step is a
+prior-art search — not a filing.
+
+### Do a prior-art search before you file
+
+A targeted prior-art search — done by an attorney with a background in your
+technology — will:
+
+1. Confirm the invention is likely novel
+2. Shape how the claims should be drafted to avoid the closest art
+3. Save you from drafting and filing an application that is dead on arrival
+4. Give you honest input on whether the commercial investment is worth it
+
+Do not skip this step. The cost of a search is small compared to the cost
+of filing an application that the examiner rejects in round one.
+
+## 2. File a provisional — but draft it like a non-provisional
+
+A **provisional patent application** is a 12-month placeholder. It
+establishes a filing date and lets you use "Patent Pending," but it is
+never examined and it expires 12 months after filing unless you convert it
+to a full non-provisional application.
+
+The trap is that most provisionals are drafted badly, on the theory that
+"we'll fix it in the non-provisional." This is a mistake. When you file the
+non-provisional a year later, your priority date depends entirely on what
+was disclosed in the provisional. Claims in the non-provisional that are
+not supported by the provisional specification do not get the earlier
+filing date — and anything that happened in that intervening year can be
+cited against them.
+
+**Rule of thumb**: draft every provisional as if it were a full non-
+provisional application. Include all the embodiments, all the claims, all
+the figures, and all the specification text you would put in a real
+application. It costs more up front. It costs less in the long run.
+
+## 3. Understand the difference between utility and design patents
+
+- A **utility patent** protects how the device *works* — its structure,
+  its function, its method of operation. This is what most people mean
+  when they say "patent." Term: 20 years from filing.
+- A **design patent** protects how the device *looks* — its ornamental
+  appearance. Term: 15 years from grant.
+
+For most medical devices, the right answer is **both**: a utility patent
+covering the functional innovation, and one or more design patents
+covering the distinctive look of the finished product. Design patents are
+cheaper, faster to issue, and surprisingly effective against knock-offs.
+
+## 4. Plan for international protection from day one
+
+Patents are territorial. A U.S. patent is enforceable in the United
+States, and nowhere else. If you think your device will ever be sold
+outside the U.S., you need to think about international protection
+before you file anywhere — not after.
+
+The standard path is the **Patent Cooperation Treaty (PCT)**: file a
+single international application that preserves your right to enter
+national-stage prosecution in any of ~150 member countries within 30
+months (or 31 months in some jurisdictions) of the priority date. A PCT
+filing does not get you any patents by itself; it buys time and options.
+
+## 5. Prosecute the application thoughtfully
+
+Once your non-provisional application is on file, the USPTO will
+eventually issue an **Office Action** — almost always with at least some
+rejections. The first Office Action typically comes 14 to 22 months
+after filing (or 6 to 12 months if you pay for **Track One** accelerated
+examination).
+
+Your response to that Office Action will shape:
+
+- The scope of the eventual claims
+- The prosecution history — which a court will later read when
+  interpreting those claims in litigation
+- The patent's vulnerability to later invalidity challenges
+
+Treat every Office Action response like a small-stakes oral argument.
+Every word in the response is evidence. Every amendment narrows the
+claim in a way that will be cited against you if you ever try to
+enforce the patent. Conducting an **examiner interview** (a 15-30 minute
+phone call with the examiner) is often the single best use of time and
+money — it can collapse three Office Action rounds into one.
+
+## 6. Don't disclose before you file
+
+Public disclosure of your invention before filing a patent application
+starts a 12-month clock in the United States and immediately destroys
+your rights in most of the rest of the world. "Public disclosure"
+includes:
+
+- Academic or conference presentations
+- Posters and published papers
+- Product demos to non-NDA investors or partners
+- Anything published on the internet
+- Some 510(k) submission interactions
+
+This is the single most expensive mistake medtech founders make. When
+in doubt, file a provisional first, talk second.
+
+## 7. Coordinate with your 510(k) strategy
+
+510(k) clearance and patent protection are different things with
+different timelines. A 510(k) submission will eventually become public
+in redacted form — which means the technical details in the submission
+can become prior art against your own later-filed applications if you
+don't have the patent strategy running in parallel. We cover this in
+more detail in [510(k) clearance vs. patent protection][510k].
+
+[510k]: /insights/510k-vs-patent-protection
+
+## 8. Budget realistically
+
+A rough cost framework for a single-invention medtech patent family in
+the U.S. only:
+
+- **Provisional application**: $5,000 – $15,000 (drafted to
+  non-provisional quality)
+- **Non-provisional application**: $12,000 – $25,000
+- **Prosecution** (two Office Action rounds + interview): $6,000 – $15,000
+- **Issue fee + first maintenance fee**: $1,500 – $3,000
+- **Ongoing maintenance** through 20 years: several thousand more
+
+International filings (PCT + national stage) can multiply the total by
+2-5x depending on how many jurisdictions you enter.
+
+These are budget anchors — every invention is different and every firm
+prices differently. If someone quotes you a flat $2,000 for a medical
+device non-provisional, run.
+
+## 9. Work with the right attorney
+
+Medical device patents are technical. You want someone who can read your
+CAD files without asking what they are looking at — ideally a registered
+patent attorney with an engineering background. The difference between
+an attorney who understands the device and one who doesn't shows up in
+claim scope, in examiner interviews, and five years later when a
+competitor tries to design around your patent.
+
+## Want to talk it through?
+
+If you have an invention you are thinking about protecting, book a free
+30-minute [strategy call](/contact). We will walk through the device,
+the likely prior-art landscape, and a practical path from provisional
+to issued claim. NDA-friendly, no obligation.
+
+-------------------------------------------------------------------------------
+

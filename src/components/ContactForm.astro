@@ -1,0 +1,156 @@
+---
+/**
+ * Contact form
+ *
+ * Submits to /api/contact (implemented as a Cloudflare Pages Function at
+ * functions/contact.ts). Progressive-enhancement friendly: works as a plain
+ * HTML POST, then upgrades to an inline fetch submission so we don't leave
+ * the page.
+ *
+ * TODO-USER-REVIEW: set the RESEND_API_KEY (or Formspree endpoint) in the
+ * Cloudflare Pages dashboard before launch.
+ */
+---
+
+<form
+  action="/api/contact"
+  method="POST"
+  class="space-y-5"
+  data-contact-form
+  novalidate
+>
+  <div class="grid gap-5 md:grid-cols-2">
+    <label class="block">
+      <span class="block text-sm font-medium text-ink-800 mb-1.5">Full name</span>
+      <input
+        type="text"
+        name="name"
+        required
+        autocomplete="name"
+        class="w-full rounded-lg border border-navy-900/15 bg-sand-50 px-4 py-3 text-ink-900 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+      />
+    </label>
+    <label class="block">
+      <span class="block text-sm font-medium text-ink-800 mb-1.5">Email</span>
+      <input
+        type="email"
+        name="email"
+        required
+        autocomplete="email"
+        class="w-full rounded-lg border border-navy-900/15 bg-sand-50 px-4 py-3 text-ink-900 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+      />
+    </label>
+  </div>
+
+  <div class="grid gap-5 md:grid-cols-2">
+    <label class="block">
+      <span class="block text-sm font-medium text-ink-800 mb-1.5">Company / organization</span>
+      <input
+        type="text"
+        name="company"
+        autocomplete="organization"
+        class="w-full rounded-lg border border-navy-900/15 bg-sand-50 px-4 py-3 text-ink-900 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+      />
+    </label>
+    <label class="block">
+      <span class="block text-sm font-medium text-ink-800 mb-1.5">Phone (optional)</span>
+      <input
+        type="tel"
+        name="phone"
+        autocomplete="tel"
+        class="w-full rounded-lg border border-navy-900/15 bg-sand-50 px-4 py-3 text-ink-900 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+      />
+    </label>
+  </div>
+
+  <label class="block">
+    <span class="block text-sm font-medium text-ink-800 mb-1.5">What can we help with?</span>
+    <select
+      name="topic"
+      class="w-full rounded-lg border border-navy-900/15 bg-sand-50 px-4 py-3 text-ink-900 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent"
+    >
+      <option>Medical device patent prosecution</option>
+      <option>Freedom-to-operate / non-infringement opinion</option>
+      <option>Portfolio strategy or licensing</option>
+      <option>Reexamination / appeals</option>
+      <option>Litigation support</option>
+      <option>Other</option>
+    </select>
+  </label>
+
+  <label class="block">
+    <span class="block text-sm font-medium text-ink-800 mb-1.5">
+      Briefly describe your invention or situation
+    </span>
+    <textarea
+      name="message"
+      rows="5"
+      required
+      class="w-full rounded-lg border border-navy-900/15 bg-sand-50 px-4 py-3 text-ink-900 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent resize-y"
+    ></textarea>
+    <span class="mt-1.5 block text-xs text-ink-500">
+      We are happy to sign your NDA before any substantive disclosure. No attorney-client relationship
+      is formed by sending this message.
+    </span>
+  </label>
+
+  {/* honeypot */}
+  <input
+    type="text"
+    name="website"
+    tabindex="-1"
+    autocomplete="off"
+    class="hidden"
+    aria-hidden="true"
+  />
+
+  <button
+    type="submit"
+    class="inline-flex items-center justify-center gap-2 bg-navy-900 text-sand-50 font-semibold rounded-full px-8 py-4 hover:bg-navy-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-sand-100"
+  >
+    Send Message
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <div data-contact-status class="text-sm hidden" role="status" aria-live="polite"></div>
+</form>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
+  const status = document.querySelector<HTMLElement>('[data-contact-status]');
+
+  if (form && status) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      status.classList.remove('hidden');
+      status.textContent = 'Sending…';
+      status.className = 'text-sm text-ink-600';
+
+      const formData = new FormData(form);
+      // honeypot
+      if (formData.get('website')) return;
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: formData,
+          headers: { Accept: 'application/json' },
+        });
+        if (res.ok) {
+          form.reset();
+          status.textContent =
+            "Thanks — we received your message and will reply within one business day.";
+          status.className = 'text-sm text-teal-700 font-medium';
+        } else {
+          throw new Error('non-200');
+        }
+      } catch {
+        status.innerHTML =
+          "Something went wrong sending that. Please email us directly at <a class='underline' href='mailto:hello@medicalpatents.com'>hello@medicalpatents.com</a>.";
+        status.className = 'text-sm text-red-700';
+      }
+    });
+  }
+</script>

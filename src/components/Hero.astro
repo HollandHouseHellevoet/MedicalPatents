@@ -1,0 +1,61 @@
+---
+import Button from './Button.astro';
+---
+
+<section class="relative overflow-hidden bg-gradient-to-b from-sand-50 via-sand-100 to-sand-100 pt-16 md:pt-24 pb-20 md:pb-28">
+  {/* Decorative schematic background */}
+  <svg
+    class="absolute inset-0 w-full h-full opacity-[0.07] pointer-events-none"
+    aria-hidden="true"
+    preserveAspectRatio="xMidYMid slice"
+    viewBox="0 0 1200 800"
+  >
+    <defs>
+      <pattern id="grid" x="0" y="0" width="64" height="64" patternUnits="userSpaceOnUse">
+        <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#0b1f3a" stroke-width="1" />
+      </pattern>
+    </defs>
+    <rect width="1200" height="800" fill="url(#grid)" />
+    <circle cx="900" cy="280" r="180" fill="none" stroke="#1fa9a0" stroke-width="1.5" />
+    <circle cx="900" cy="280" r="120" fill="none" stroke="#0b1f3a" stroke-width="1" />
+    <circle cx="900" cy="280" r="60" fill="none" stroke="#0b1f3a" stroke-width="1" />
+    <path d="M 720 280 L 1080 280 M 900 100 L 900 460" stroke="#0b1f3a" stroke-width="1" />
+    <path d="M 150 600 Q 300 450 450 600 T 750 600" fill="none" stroke="#1fa9a0" stroke-width="1.5" />
+  </svg>
+
+  <div class="container-wide relative">
+    <div class="max-w-4xl">
+      <p class="eyebrow fade-up">
+        <span class="inline-block w-6 h-px bg-teal-600 align-middle mr-2"></span>
+        U.S. Medical Device Patent Practice
+      </p>
+
+      <h1 class="mt-5 fade-up fade-up-delay-1 text-balance">
+        Medical device patents,
+        <span class="block text-teal-700 italic">prosecuted with engineering precision.</span>
+      </h1>
+
+      <p class="mt-7 text-lg md:text-xl text-ink-700 max-w-2xl leading-relaxed fade-up fade-up-delay-2">
+        John Behles, Esq. is a registered U.S. patent attorney and mechanical engineer who has spent
+        20+ years translating medical device innovation into defensible, commercially-valuable
+        intellectual property — from first provisional to issued claim to license deal.
+      </p>
+
+      <div class="mt-9 flex flex-wrap items-center gap-4 fade-up fade-up-delay-3">
+        <Button href="/contact" variant="primary" size="lg">
+          Schedule a Strategy Call
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </Button>
+        <Button href="/about" variant="ghost" size="lg">
+          Meet John Behles
+        </Button>
+      </div>
+
+      <p class="mt-6 text-sm text-ink-500 fade-up fade-up-delay-3">
+        Free 30-minute call · Happy to sign your NDA first · Reply within one business day
+      </p>
+    </div>
+  </div>
+</section>

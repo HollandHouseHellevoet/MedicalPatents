@@ -1,0 +1,23 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Button from '@components/Button.astro';
+---
+
+<BaseLayout
+  title="Page not found"
+  description="The page you requested could not be found."
+  noindex={true}
+>
+  <section class="container-wide py-24 md:py-32 text-center">
+    <p class="eyebrow">404</p>
+    <h1 class="mt-4">We can't find that page.</h1>
+    <p class="mt-5 text-lg text-ink-700 max-w-xl mx-auto">
+      The link may be broken, or the page may have been moved. Let's get you back on track.
+    </p>
+    <div class="mt-8 flex justify-center gap-3 flex-wrap">
+      <Button href="/" variant="primary">Go to home</Button>
+      <Button href="/insights" variant="ghost">Browse insights</Button>
+      <Button href="/contact" variant="ghost">Contact us</Button>
+    </div>
+  </section>
+</BaseLayout>

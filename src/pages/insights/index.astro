@@ -1,0 +1,88 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import BreadcrumbTrail from '@components/BreadcrumbTrail.astro';
+import CTA from '@components/CTA.astro';
+import { getCollection } from 'astro:content';
+import { breadcrumbSchema } from '@lib/schema';
+
+const insights = (await getCollection('insights')).sort(
+  (a, b) => b.data.publishedDate.getTime() - a.data.publishedDate.getTime(),
+);
+
+const schema = [
+  breadcrumbSchema([
+    { name: 'Home', url: '/' },
+    { name: 'Insights', url: '/insights' },
+  ]),
+];
+
+const fmtDate = (d: Date) =>
+  d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+---
+
+<BaseLayout
+  title="Insights — Medical Device Patent Guides & Analysis"
+  description="Practical, plain-English writing on medical device patents — by John Behles, Esq. Topics include patenting process, FTO, 510(k) coordination, and portfolio strategy."
+  schema={schema}
+>
+  <header class="bg-sand-50 border-b border-navy-900/8">
+    <div class="container-wide pt-10 pb-14">
+      <BreadcrumbTrail items={[{ name: 'Home', href: '/' }, { name: 'Insights' }]} />
+      <div class="mt-6 max-w-3xl">
+        <p class="eyebrow">Insights</p>
+        <h1 class="mt-3 text-balance">Practical guides for medtech innovators.</h1>
+        <p class="mt-5 text-lg md:text-xl text-ink-700 leading-relaxed">
+          Plain-English writing on the questions our clients actually ask — written by
+          John Behles, not a marketing ghostwriter. No fluff, no jargon, and no generic
+          "what is a patent" posts.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <section class="container-wide py-14 md:py-20">
+    <ul class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      {
+        insights.map((post) => (
+          <li>
+            <a
+              href={`/insights/${post.id}`}
+              class="group block h-full rounded-xl border border-navy-900/8 bg-sand-50 p-8 hover:border-teal-500/60 hover:shadow-[0_8px_32px_-8px_rgba(11,31,58,0.15)] transition-all"
+            >
+              <div class="flex items-center gap-3 text-xs text-ink-500">
+                <time datetime={post.data.publishedDate.toISOString()}>{fmtDate(post.data.publishedDate)}</time>
+                {post.data.readingTime && (
+                  <>
+                    <span class="text-ink-300">·</span>
+                    <span>{post.data.readingTime} min read</span>
+                  </>
+                )}
+              </div>
+              <h2 class="mt-4 text-xl lg:text-2xl font-serif font-medium text-navy-900 group-hover:text-teal-700 transition-colors leading-tight">
+                {post.data.title}
+              </h2>
+              <p class="mt-4 text-sm text-ink-600 leading-relaxed">{post.data.description}</p>
+              {post.data.tags && post.data.tags.length > 0 && (
+                <div class="mt-5 flex flex-wrap gap-2">
+                  {post.data.tags.slice(0, 3).map((tag) => (
+                    <span class="inline-flex items-center rounded-full bg-teal-50 text-teal-800 px-2.5 py-0.5 text-xs font-medium">
+                      #{tag}
+                    </span>
+                  ))}
+                </div>
+              )}
+              <span class="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-teal-700 group-hover:gap-2.5 transition-all">
+                Read article
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <CTA />
+</BaseLayout>

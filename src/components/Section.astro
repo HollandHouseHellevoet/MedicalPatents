@@ -1,0 +1,24 @@
+---
+interface Props {
+  id?: string;
+  tone?: 'default' | 'navy' | 'sand' | 'cream' | 'teal';
+  class?: string;
+  narrow?: boolean;
+}
+
+const { id, tone = 'default', class: klass = '', narrow = false } = Astro.props;
+
+const tones: Record<NonNullable<Props['tone']>, string> = {
+  default: 'bg-transparent text-ink-900',
+  navy: 'bg-navy-900 text-sand-50',
+  sand: 'bg-sand-200 text-ink-900',
+  cream: 'bg-sand-50 text-ink-900',
+  teal: 'bg-teal-600 text-white',
+};
+---
+
+<section id={id} class:list={['section-y', tones[tone], klass]}>
+  <div class={narrow ? 'container-narrow' : 'container-wide'}>
+    <slot />
+  </div>
+</section>

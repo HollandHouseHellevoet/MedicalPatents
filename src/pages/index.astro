@@ -1,0 +1,198 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Hero from '@components/Hero.astro';
+import TrustBar from '@components/TrustBar.astro';
+import ServiceCard from '@components/ServiceCard.astro';
+import IndustryCard from '@components/IndustryCard.astro';
+import CTA from '@components/CTA.astro';
+import Button from '@components/Button.astro';
+import { personSchema } from '@lib/schema';
+import { ATTORNEY, SITE } from '@lib/site';
+import { getCollection } from 'astro:content';
+
+const services = (await getCollection('services')).sort(
+  (a, b) => a.data.order - b.data.order,
+);
+
+const industries = (await getCollection('industries')).sort(
+  (a, b) => a.data.order - b.data.order,
+);
+
+const insights = (await getCollection('insights'))
+  .sort(
+    (a, b) =>
+      b.data.publishedDate.getTime() - a.data.publishedDate.getTime(),
+  )
+  .slice(0, 3);
+
+const fmtDate = (d: Date) =>
+  d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+---
+
+<BaseLayout
+  title={SITE.name}
+  description={SITE.description}
+  schema={[personSchema()]}
+>
+  <Hero />
+  <TrustBar />
+
+  {/* ───────────── Services ───────────── */}
+  <section class="section-y">
+    <div class="container-wide">
+      <div class="max-w-2xl mb-14">
+        <p class="eyebrow">What we do</p>
+        <h2 class="mt-3">A full-service IP practice, built for medical device companies.</h2>
+        <p class="mt-5 text-lg text-ink-700 leading-relaxed">
+          Every engagement is run by a registered patent attorney who can read your CAD files
+          and understand your device the way your engineers do — because he was one.
+        </p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {
+          services.map((s) => (
+            <ServiceCard
+              href={`/services/${s.id}`}
+              title={s.data.title}
+              description={s.data.description}
+              icon={s.data.icon}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  {/* ───────────── Industries ───────────── */}
+  <section class="bg-sand-200/60 section-y">
+    <div class="container-wide">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <p class="eyebrow">Industries we serve</p>
+          <h2 class="mt-3">Deep domain expertise across medtech.</h2>
+        </div>
+        <Button href="/industries" variant="ghost" size="sm" class="self-start md:self-end">
+          All Industries →
+        </Button>
+      </div>
+
+      <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {
+          industries.map((i) => (
+            <IndustryCard
+              href={`/industries/${i.id}`}
+              title={i.data.title}
+              description={i.data.description}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  {/* ───────────── Bio teaser ───────────── */}
+  <section class="section-y bg-sand-50">
+    <div class="container-wide grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] items-center">
+      <div class="order-2 lg:order-1">
+        <div class="relative aspect-[4/5] rounded-2xl bg-gradient-to-br from-navy-900 via-navy-800 to-teal-800 overflow-hidden flex items-center justify-center">
+          {/* TODO-USER-REVIEW: replace with real headshot */}
+          <svg class="absolute inset-0 w-full h-full opacity-10" aria-hidden="true" viewBox="0 0 400 500">
+            <defs>
+              <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.2" fill="#fff" />
+              </pattern>
+            </defs>
+            <rect width="400" height="500" fill="url(#dots)" />
+          </svg>
+          <div class="relative text-center text-sand-100 p-8">
+            <div class="w-28 h-28 mx-auto rounded-full bg-sand-100/10 ring-2 ring-sand-100/20 flex items-center justify-center mb-5">
+              <span class="font-serif text-4xl text-sand-100">JB</span>
+            </div>
+            <p class="font-serif text-2xl">John Behles</p>
+            <p class="text-sand-200/80 text-sm mt-1">Esq. · P.E. Background</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="order-1 lg:order-2">
+        <p class="eyebrow">About</p>
+        <h2 class="mt-3">{ATTORNEY.name}, {ATTORNEY.honorific}</h2>
+        <p class="mt-2 text-lg text-teal-700 font-serif italic">
+          Registered U.S. Patent Attorney · Mechanical Engineer
+        </p>
+        <p class="mt-6 text-ink-700 leading-relaxed">
+          John is a registered U.S. patent attorney and mechanical engineer with 20+ years of
+          experience prosecuting and defending intellectual property for medical device
+          innovators. Trained at the University of Tulsa (B.S. Mechanical Engineering and J.D.),
+          John brings the rare combination of technical fluency and legal rigor that medtech
+          clients need: someone who can read the engineering drawings, understand the
+          mechanism, and translate that understanding into defensible, commercially-valuable
+          patent claims.
+        </p>
+        <p class="mt-4 text-ink-700 leading-relaxed">
+          In addition to his patent practice, John serves as a Legal Advisor to the PhyCap
+          Fund, a physician-led healthcare investment initiative — an engagement that keeps
+          him grounded in the commercial realities his medtech clients face every day.
+        </p>
+        <div class="mt-7">
+          <Button href="/about" variant="ghost" size="md">
+            Read John's Full Bio →
+          </Button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {/* ───────────── Insights ───────────── */}
+  <section class="section-y">
+    <div class="container-wide">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <p class="eyebrow">Insights</p>
+          <h2 class="mt-3">Practical guides for medtech innovators.</h2>
+          <p class="mt-5 text-ink-700 leading-relaxed">
+            Plain-English writing on the questions our clients actually ask —
+            written by John Behles, not a ghostwriter.
+          </p>
+        </div>
+        <Button href="/insights" variant="ghost" size="sm" class="self-start md:self-end">
+          All Insights →
+        </Button>
+      </div>
+
+      <div class="grid gap-8 md:grid-cols-3">
+        {
+          insights.map((post) => (
+            <a
+              href={`/insights/${post.id}`}
+              class="group block rounded-xl border border-navy-900/8 bg-sand-50 p-7 hover:border-teal-500/60 hover:shadow-[0_8px_32px_-8px_rgba(11,31,58,0.15)] transition-all"
+            >
+              <div class="flex items-center gap-3 text-xs text-ink-500">
+                <time datetime={post.data.publishedDate.toISOString()}>{fmtDate(post.data.publishedDate)}</time>
+                {post.data.readingTime && (
+                  <>
+                    <span class="text-ink-300">·</span>
+                    <span>{post.data.readingTime} min read</span>
+                  </>
+                )}
+              </div>
+              <h3 class="mt-4 text-xl font-serif font-medium text-navy-900 group-hover:text-teal-700 transition-colors leading-snug">
+                {post.data.title}
+              </h3>
+              <p class="mt-3 text-sm text-ink-600 leading-relaxed">{post.data.description}</p>
+              <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-teal-700 group-hover:gap-2.5 transition-all">
+                Read article
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <CTA />
+</BaseLayout>

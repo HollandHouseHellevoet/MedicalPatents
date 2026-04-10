@@ -1,0 +1,62 @@
+---
+import Button from './Button.astro';
+
+interface Props {
+  heading?: string;
+  subheading?: string;
+  tone?: 'navy' | 'teal' | 'sand';
+}
+
+const {
+  heading = 'Ready to protect what you are building?',
+  subheading = 'Book a free 30-minute strategy call. We will walk through your invention, map the patent landscape, and tell you honestly what we can (and can\'t) protect.',
+  tone = 'navy',
+} = Astro.props;
+
+const tones = {
+  navy: 'bg-navy-900 text-sand-50',
+  teal: 'bg-teal-700 text-white',
+  sand: 'bg-sand-200 text-navy-900',
+};
+---
+
+<section class:list={['relative overflow-hidden', tones[tone]]}>
+  {
+    tone === 'navy' && (
+      <svg class="absolute inset-0 w-full h-full opacity-5" aria-hidden="true" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice">
+        <circle cx="1000" cy="200" r="160" fill="none" stroke="currentColor" stroke-width="1" />
+        <circle cx="1000" cy="200" r="100" fill="none" stroke="currentColor" stroke-width="1" />
+        <circle cx="1000" cy="200" r="40" fill="none" stroke="currentColor" stroke-width="1" />
+      </svg>
+    )
+  }
+  <div class="container-wide section-y relative">
+    <div class="max-w-3xl">
+      <h2 class:list={[tone === 'navy' ? 'text-sand-50' : '']}>{heading}</h2>
+      <p class:list={['mt-5 text-lg max-w-2xl leading-relaxed', tone === 'navy' ? 'text-sand-200/90' : 'text-ink-700']}>
+        {subheading}
+      </p>
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <Button
+          href="/contact"
+          variant={tone === 'navy' ? 'secondary' : 'primary'}
+          size="lg"
+        >
+          Schedule a Strategy Call
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </Button>
+        <a
+          href="/insights/how-to-patent-a-medical-device"
+          class:list={[
+            'text-sm font-medium underline underline-offset-4',
+            tone === 'navy' ? 'text-sand-200 hover:text-teal-300' : 'text-teal-700 hover:text-teal-800',
+          ]}
+        >
+          Or read: How to patent a medical device →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
